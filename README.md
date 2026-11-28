@@ -10,7 +10,7 @@ Information Systems graduate, Telkom University (2026) · GPA 3.61/4.00.
 
 ## About
 
-A personal portfolio connecting business analysis, enterprise architecture, software development and application integration. The website includes seven project case studies, interactive browser previews, certifications, experience and education.
+A personal portfolio connecting business analysis, enterprise architecture, software development and application integration. The website includes eight curated project case studies (including DALANG), interactive browser previews, certifications, experience, education, and a live public GitHub activity feed.
 
 **[Explore the live portfolio →](https://kahfifauzan.github.io/)**
 
@@ -25,12 +25,15 @@ A personal portfolio connecting business analysis, enterprise architecture, soft
 | MoneyFlow | Flutter, Firebase, personal finance analytics | [Repository](https://github.com/KahfiFauzan/MoneyFlow) |
 | TicketMaster — Project IAE | Python, Flask, GraphQL, microservices | [Repository](https://github.com/KahfiFauzan/Project-IAE) |
 | Rexxaz Assistant v13 | JavaScript, Cloudflare Workers/KV, multi-provider AI and API integration | [Case study](https://kahfifauzan.github.io/#work) |
+| DALANG — Daur Ulang Marketplace | Laravel, MySQL, recycled-product catalog and customer ordering, simulated QR checkout | [Repository](https://github.com/KahfiFauzan/DALANG_TIM_343_SI4610) |
 
 ## Portfolio stack
 
 HTML5, CSS3, vanilla JavaScript and GitHub Pages. No backend is required to open the portfolio.
 
-Interactive previews use fictional data and simulated responses, not live production services, native Flutter builds or real AI/API requests. Source repositories and Figma links are provided where available. Rexxaz Worker code, credentials and owner IDs are not included.
+The **Latest code & repositories** section fetches public repositories from the GitHub REST API without an API key. It refreshes when visitors open the page, with a 20-minute browser cache and automatic rechecks while the tab stays open. On API errors or rate limits it shows previously cached results or selected fallback links. No private repositories are fetched. Curated project descriptions/screenshots are deliberately maintained manually; commits to the public repositories update the activity feed, but do not rewrite their case studies. GitHub Pages publishes this static portfolio automatically from `main`.
+
+Interactive previews use fictional data and simulated responses, not live production services, native Flutter builds or real AI/API requests. The DALANG feature overview is not a deployed checkout, and its QR demonstration is not a real payment. Source repositories and Figma links are provided where available. Rexxaz Worker code, credentials and owner IDs are not included.
 
 ## Local development
 
