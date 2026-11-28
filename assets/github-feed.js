@@ -1,6 +1,6 @@
-/* Public GitHub repository activity: no API token, no GitHub account login.
- * The public GitHub REST endpoint has anonymous API rate limits.
- * Curated case studies are maintained separately; this feed updates automatically.
+/* Automatic GitHub public repository metadata (no API token required).
+ * "Repo created" is NOT a project's development start. "Last code update"
+ * is the GitHub push time. Dates are presented in Asia/Jakarta (WIB).
  */
 (function () {
     'use strict';
@@ -10,11 +10,11 @@
     const status = document.getElementById('githubSyncStatus');
     if (!list || !status) return;
 
-    const cacheKey = 'kahfi-portfolio-public-repos-v1';
+    const cacheKey = 'kahfi-portfolio-github-dates-v2';
     const cacheDuration = 20 * 60 * 1000;
     let inFlight = false;
 
-    function storageRead() {
+    function readCache() {
         try {
             return JSON.parse(localStorage.getItem(cacheKey) || 'null');
         } catch (error) {
@@ -22,22 +22,41 @@
         }
     }
 
-    function storageWrite(value) {
+    function saveCache(value) {
         try {
             localStorage.setItem(cacheKey, JSON.stringify(value));
         } catch (error) {
-            // Browsers can disable storage; the portfolio still works.
+            // Local storage can be unavailable, e.g. private browsing.
         }
     }
 
-    function formatUpdated(dateString) {
-        const date = new Date(dateString);
-        if (Number.isNaN(date.getTime())) return 'Recently updated';
-        return 'Updated ' + new Intl.DateTimeFormat('en', {
+    function formatDate(value) {
+        if (!value) return 'Not available';
+        const date = new Date(value);
+        if (Number.isNaN(date.getTime())) return 'Not available';
+        return new Intl.DateTimeFormat('en-GB', {
             day: 'numeric',
             month: 'short',
-            year: 'numeric'
+            year: 'numeric',
+            timeZone: 'Asia/Jakarta'
         }).format(date);
+    }
+
+    function makeDateRow(label, value) {
+        const row = document.createElement('span');
+        row.className = 'github-date-row';
+
+        const caption = document.createElement('span');
+        caption.textContent = label;
+
+        const time = document.createElement('time');
+        time.textContent = formatDate(value);
+        if (value && !Number.isNaN(new Date(value).getTime())) {
+            time.dateTime = value;
+        }
+
+        row.append(caption, time);
+        return row;
     }
 
     function renderRepos(repos) {
@@ -45,61 +64,70 @@
 
         repos.forEach(function (repo) {
             if (!repo || !repo.name) return;
+
             const card = document.createElement('a');
             card.className = 'github-repo';
             card.href = 'https://github.com/' + user + '/' + encodeURIComponent(repo.name);
             card.target = '_blank';
             card.rel = 'noopener noreferrer';
 
-            const top = document.createElement('span');
-            top.className = 'github-repo-top';
-
+            const heading = document.createElement('span');
+            heading.className = 'github-repo-top';
             const title = document.createElement('strong');
             title.textContent = repo.name;
             const arrow = document.createElement('span');
             arrow.textContent = '↗';
             arrow.setAttribute('aria-hidden', 'true');
-            top.append(title, arrow);
+            heading.append(title, arrow);
 
-            const desc = document.createElement('p');
-            desc.textContent = repo.description || 'Public source code and project updates on GitHub.';
+            const description = document.createElement('p');
+            description.textContent = repo.description || 'Explore the public source repository and development history.';
 
-            const meta = document.createElement('span');
-            meta.className = 'github-repo-meta';
-            meta.textContent = (repo.language || 'Repository') + ' · ' + formatUpdated(repo.pushed_at);
-            card.append(top, desc, meta);
+            const dates = document.createElement('div');
+            dates.className = 'github-repo-dates';
+            dates.append(
+                makeDateRow('Repository created', repo.created_at),
+                makeDateRow('Last code update', repo.pushed_at)
+            );
+
+            const language = document.createElement('span');
+            language.className = 'github-repo-language';
+            language.textContent = repo.language || 'Public repository';
+
+            card.append(heading, description, dates, language);
             fragment.appendChild(card);
         });
 
-        if (fragment.childNodes.length) {
-            list.replaceChildren(fragment);
-        }
+        if (fragment.childNodes.length > 0) list.replaceChildren(fragment);
     }
 
     async function refreshRepos() {
         if (inFlight || document.visibilityState === 'hidden') return;
-        const now = Date.now();
-        const cached = storageRead();
 
-        if (cached && Array.isArray(cached.repos) && cached.repos.length && now - cached.savedAt < cacheDuration) {
+        const now = Date.now();
+        const cached = readCache();
+        if (
+            cached && Array.isArray(cached.repos) && cached.repos.length &&
+            Number.isFinite(cached.savedAt) && now - cached.savedAt < cacheDuration
+        ) {
             renderRepos(cached.repos);
-            status.textContent = 'Public GitHub activity · auto-refreshes every 20 minutes';
+            status.textContent = 'Public GitHub metadata · WIB · checked every 20 minutes';
             return;
         }
 
         inFlight = true;
         const controller = new AbortController();
-        const timeout = setTimeout(function () { controller.abort(); }, 9000);
+        const timeoutId = setTimeout(function () { controller.abort(); }, 9000);
 
         try {
-            const response = await fetch('https://api.github.com/users/' + user + '/repos?per_page=100&sort=pushed&direction=desc', {
-                headers: { 'Accept': 'application/vnd.github+json' },
-                signal: controller.signal
-            });
-            if (!response.ok) throw new Error('GitHub API HTTP ' + response.status);
+            const response = await fetch(
+                'https://api.github.com/users/' + user + '/repos?per_page=100&sort=pushed&direction=desc',
+                { headers: { Accept: 'application/vnd.github+json' }, signal: controller.signal }
+            );
+            if (!response.ok) throw new Error('GitHub API returned ' + response.status);
 
             const data = await response.json();
-            if (!Array.isArray(data)) throw new Error('Unexpected GitHub response');
+            if (!Array.isArray(data)) throw new Error('Unexpected GitHub API response');
 
             const latest = data
                 .filter(function (repo) {
@@ -115,24 +143,25 @@
                         name: repo.name,
                         description: repo.description || '',
                         language: repo.language || '',
+                        created_at: repo.created_at,
                         pushed_at: repo.pushed_at
                     };
                 });
 
-            if (!latest.length) throw new Error('No public repositories found');
+            if (!latest.length) throw new Error('No public repositories returned');
 
             renderRepos(latest);
-            storageWrite({ savedAt: now, repos: latest });
-            status.textContent = 'Synced with public GitHub repositories · refreshes automatically';
+            saveCache({ savedAt: now, repos: latest });
+            status.textContent = 'Live public GitHub data · dates in WIB · updates every 20 minutes';
         } catch (error) {
             if (cached && Array.isArray(cached.repos) && cached.repos.length) {
                 renderRepos(cached.repos);
-                status.textContent = 'Showing saved GitHub activity · live updates temporarily unavailable';
+                status.textContent = 'Showing saved GitHub dates · live sync temporarily unavailable';
             } else {
-                status.textContent = 'Showing selected repositories · GitHub live updates temporarily unavailable';
+                status.textContent = 'Showing selected repos · GitHub live sync temporarily unavailable';
             }
         } finally {
-            clearTimeout(timeout);
+            clearTimeout(timeoutId);
             inFlight = false;
         }
     }

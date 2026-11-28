@@ -16,22 +16,22 @@ A personal portfolio connecting business analysis, enterprise architecture, soft
 
 ## Selected projects
 
-| Project | Focus | Source |
-| --- | --- | --- |
-| SIAKANG | Enterprise architecture, TOGAF ADM 10, flood preparedness | [Case study](https://kahfifauzan.github.io/#work) |
-| Fallout & Pelurusan | Laravel reporting, Telegram Bot API | [Repository](https://github.com/KahfiFauzan/KP-Telkom2025) |
-| Village Letter Monitoring | Business processes, administrative dashboard | [Repository](https://github.com/KahfiFauzan/monitoringsurat) |
-| ListNote | Flutter, Firebase, notes and task management | [Repository](https://github.com/KahfiFauzan/ListNote) |
-| MoneyFlow | Flutter, Firebase, personal finance analytics | [Repository](https://github.com/KahfiFauzan/MoneyFlow) |
-| TicketMaster — Project IAE | Python, Flask, GraphQL, microservices | [Repository](https://github.com/KahfiFauzan/Project-IAE) |
-| Rexxaz Assistant v13 | JavaScript, Cloudflare Workers/KV, multi-provider AI and API integration | [Case study](https://kahfifauzan.github.io/#work) |
-| DALANG — Daur Ulang Marketplace | Laravel, MySQL, recycled-product catalog and customer ordering, simulated QR checkout | [Repository](https://github.com/KahfiFauzan/DALANG_TIM_343_SI4610) |
+| Project | Period of work | Focus | Source |
+| --- | --- | --- | --- |
+| SIAKANG | 2026 (thesis) | Enterprise architecture, TOGAF ADM 10, flood preparedness | [Case study](https://kahfifauzan.github.io/#work) |
+| Fallout & Pelurusan | Jun–Aug 2025 (internship) | Laravel reporting, Telegram Bot API | [Repository](https://github.com/KahfiFauzan/KP-Telkom2025) |
+| Village Letter Monitoring | 2025–2026 (capstone) | Business processes, administrative dashboard | [Repository](https://github.com/KahfiFauzan/monitoringsurat) |
+| ListNote | 2026 (development) | Flutter, Firebase, notes and task management | [Repository](https://github.com/KahfiFauzan/ListNote) |
+| MoneyFlow | 2026 (development) | Flutter, Firebase, personal finance analytics | [Repository](https://github.com/KahfiFauzan/MoneyFlow) |
+| TicketMaster — Project IAE | 2025 (academic project) | Python, Flask, GraphQL, microservices | [Repository](https://github.com/KahfiFauzan/Project-IAE) |
+| Rexxaz Assistant v13 | 2026 (AI project) | JavaScript, Cloudflare Workers/KV, multi-provider AI and API integration | [Case study](https://kahfifauzan.github.io/#work) |
+| DALANG — Daur Ulang Marketplace | 2025–2026 (team project) | Laravel, MySQL, recycled-product catalog and customer ordering, simulated QR checkout | [Repository](https://github.com/KahfiFauzan/DALANG_TIM_343_SI4610) |
 
 ## Portfolio stack
 
 HTML5, CSS3, vanilla JavaScript and GitHub Pages. No backend is required to open the portfolio.
 
-The **Latest code & repositories** section fetches public repositories from the GitHub REST API without an API key. It refreshes when visitors open the page, with a 20-minute browser cache and automatic rechecks while the tab stays open. On API errors or rate limits it shows previously cached results or selected fallback links. No private repositories are fetched. Curated project descriptions/screenshots are deliberately maintained manually; commits to the public repositories update the activity feed, but do not rewrite their case studies. GitHub Pages publishes this static portfolio automatically from `main`.
+The **Latest code & repositories** section fetches public repositories from the GitHub REST API without an API key. It shows **repository creation date** and **last pushed code date** separately, formatted in Asia/Jakarta time (WIB). GitHub creation may be much later than real-world work, so the curated project timeline above is independent. The feed refreshes when visitors open the page, with a 20-minute browser cache and automatic rechecks while the tab stays open. On API errors or rate limits it shows previously cached results or selected fallback links. No private repositories are fetched. Curated project descriptions/screenshots are deliberately maintained manually; commits to the public repositories update the activity feed, but do not rewrite their case studies. GitHub Pages publishes this static portfolio automatically from `main`.
 
 Interactive previews use fictional data and simulated responses, not live production services, native Flutter builds or real AI/API requests. The DALANG feature overview is not a deployed checkout, and its QR demonstration is not a real payment. Source repositories and Figma links are provided where available. Rexxaz Worker code, credentials and owner IDs are not included.
 
