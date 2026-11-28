@@ -19,13 +19,17 @@ A personal portfolio connecting business analysis, enterprise architecture, soft
 | Project | Period of work | Focus | Source |
 | --- | --- | --- | --- |
 | SIAKANG | 2026 (thesis) | Enterprise architecture, TOGAF ADM 10, flood preparedness | [Case study](https://kahfifauzan.github.io/#work) |
-| Fallout & Pelurusan | Jun–Aug 2025 (internship) | Laravel reporting, Telegram Bot API | [Repository](https://github.com/KahfiFauzan/KP-Telkom2025) |
+| Fallout & Pelurusan | Started Jun 2025 (internship) | Laravel reporting, Telegram Bot API | [Repository](https://github.com/KahfiFauzan/KP-Telkom2025) |
 | Village Letter Monitoring | 2025–2026 (capstone) | Business processes, administrative dashboard | [Repository](https://github.com/KahfiFauzan/monitoringsurat) |
 | ListNote | 2026 (development) | Flutter, Firebase, notes and task management | [Repository](https://github.com/KahfiFauzan/ListNote) |
 | MoneyFlow | 2026 (development) | Flutter, Firebase, personal finance analytics | [Repository](https://github.com/KahfiFauzan/MoneyFlow) |
 | TicketMaster — Project IAE | 2025 (academic project) | Python, Flask, GraphQL, microservices | [Repository](https://github.com/KahfiFauzan/Project-IAE) |
 | Rexxaz Assistant v13 | 2026 (AI project) | JavaScript, Cloudflare Workers/KV, multi-provider AI and API integration | [Case study](https://kahfifauzan.github.io/#work) |
 | DALANG — Daur Ulang Marketplace | 2025–2026 (team project) | Laravel, MySQL, recycled-product catalog and customer ordering, simulated QR checkout | [Repository](https://github.com/KahfiFauzan/DALANG_TIM_343_SI4610) |
+
+**KP Telkom repository history:** Fallout & Pelurusan development started in **June 2025**, during the June–August 2025 Infranexia internship. The earlier GitHub repository was deleted and the current `KP-Telkom2025` repository was re-uploaded on **27 November 2026**. The GitHub-created date reflects this later repository, not the start of the work.
+
+The public web portfolio omits its separate Skills/Capabilities section; technical skills are still visible on relevant project case studies.
 
 ## Portfolio stack
 

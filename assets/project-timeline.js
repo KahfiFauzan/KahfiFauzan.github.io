@@ -14,8 +14,8 @@
             detail: 'Undergraduate thesis associated with the 2026 graduation cycle. The exact month when research began is not established by the portfolio.'
         },
         {
-            label: 'Jun–Aug 2025 · Internship',
-            detail: 'Software development work during the Infranexia internship (June–August 2025). The GitHub repository was created on 27 November 2026; that is a later upload date, not the start of the internship.'
+            label: 'Started Jun 2025 · Internship',
+            detail: 'Work on the KP Telkom Fallout & Pelurusan reporting system began in June 2025 during the Infranexia internship (June–August 2025). The earlier GitHub repository was deleted, and the current repository was re-uploaded on 27 November 2026. This GitHub creation date is not the project start date.'
         },
         {
             label: '2025–2026 · Capstone',

@@ -42,6 +42,17 @@
         }).format(date);
     }
 
+    function makeTextRow(label, value) {
+        const row = document.createElement('span');
+        row.className = 'github-date-row';
+        const caption = document.createElement('span');
+        caption.textContent = label;
+        const text = document.createElement('strong');
+        text.textContent = value;
+        row.append(caption, text);
+        return row;
+    }
+
     function makeDateRow(label, value) {
         const row = document.createElement('span');
         row.className = 'github-date-row';
@@ -85,16 +96,30 @@
 
             const dates = document.createElement('div');
             dates.className = 'github-repo-dates';
-            dates.append(
-                makeDateRow('Repository created', repo.created_at),
-                makeDateRow('Last code update', repo.pushed_at)
-            );
+            if (repo.name === 'KP-Telkom2025') {
+                dates.append(
+                    makeTextRow('Project started', 'Jun 2025'),
+                    makeDateRow('Current repo created', repo.created_at),
+                    makeDateRow('Last code update', repo.pushed_at)
+                );
+            } else {
+                dates.append(
+                    makeDateRow('Repository created', repo.created_at),
+                    makeDateRow('Last code update', repo.pushed_at)
+                );
+            }
 
             const language = document.createElement('span');
             language.className = 'github-repo-language';
             language.textContent = repo.language || 'Public repository';
 
             card.append(heading, description, dates, language);
+            if (repo.name === 'KP-Telkom2025') {
+                const note = document.createElement('span');
+                note.className = 'github-repo-history';
+                note.textContent = 'Earlier repository deleted and re-uploaded. Project history dates back to June 2025.';
+                card.appendChild(note);
+            }
             fragment.appendChild(card);
         });
 
@@ -129,15 +154,29 @@
             const data = await response.json();
             if (!Array.isArray(data)) throw new Error('Unexpected GitHub API response');
 
-            const latest = data
+            const repositories = data
                 .filter(function (repo) {
                     return repo && !repo.fork && !repo.archived && !repo.disabled &&
                         repo.name !== 'KahfiFauzan.github.io' && repo.name !== 'KahfiFauzan';
                 })
                 .sort(function (a, b) {
                     return new Date(b.pushed_at).getTime() - new Date(a.pushed_at).getTime();
-                })
-                .slice(0, 6)
+                });
+            const selected = repositories.slice(0, 6);
+
+            // Keep the 2025 internship project visible even if the newer
+            // replacement repository is pushed down by more recent projects.
+            const kpTelkom = repositories.find(function (repo) {
+                return repo.name === 'KP-Telkom2025';
+            });
+            if (kpTelkom && !selected.some(function (repo) {
+                return repo.name === 'KP-Telkom2025';
+            })) {
+                if (selected.length === 6) selected.pop();
+                selected.push(kpTelkom);
+            }
+
+            const latest = selected
                 .map(function (repo) {
                     return {
                         name: repo.name,
