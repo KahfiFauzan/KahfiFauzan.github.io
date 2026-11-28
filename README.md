@@ -23,7 +23,7 @@ A personal portfolio connecting business analysis, enterprise architecture, soft
 | Village Letter Monitoring | 2025–2026 (capstone) | Business processes, administrative dashboard | [Repository](https://github.com/KahfiFauzan/monitoringsurat) |
 | ListNote | 2026 (development) | Flutter, Firebase, notes and task management | [Repository](https://github.com/KahfiFauzan/ListNote) |
 | MoneyFlow | 2026 (development) | Flutter, Firebase, personal finance analytics | [Repository](https://github.com/KahfiFauzan/MoneyFlow) |
-| TicketMaster — Project IAE | 2025 (academic project) | Python, Flask, GraphQL, microservices | [Repository](https://github.com/KahfiFauzan/Project-IAE) |
+| TicketMaster — Project IAE | 2025 academic project; Route API tested 28 Nov 2026 | Flask, REST API, GraphQL query/mutation, SQLite | [Repository](https://github.com/KahfiFauzan/Project-IAE) |
 | Rexxaz Assistant v13 | 2026 (AI project) | JavaScript, Cloudflare Workers/KV, multi-provider AI and API integration | [Case study](https://kahfifauzan.github.io/#work) |
 | Bot KML | Jul–Aug 2025 (internship prototype) | Node.js Telegram bot, telecom asset locations, cable-distance estimates, KML and CSV RAB | [Source](https://github.com/KahfiFauzan/BotKML) |
 | DALANG — Daur Ulang Marketplace | 2025–2026 (team project) | Laravel, MySQL, recycled-product catalog and customer ordering, simulated QR checkout | [Repository](https://github.com/KahfiFauzan/DALANG_TIM_343_SI4610) |
@@ -63,3 +63,9 @@ Original career photographs, research diagrams and credential documents are incl
 ## Bot KML — limitations
 
 This is a source-grounded **internship prototype**, not production mapping or automated incident detection. The interactive portfolio viewer draws synthetic ODC/ODP labels and cable waypoints, demonstrates the impact of adding route points on estimated Haversine distances, and exports fictional KML placemarks. The original code uses Geoapify's OSM-bright static-map style; it does **not** automatically find the nearest real ODP/ODC or compute true cable lengths. The repository URL remains BotKML for link compatibility.
+
+## Project IAE — verified REST/GraphQL integration (28 Nov 2026)
+
+The developer tested Python on Windows without Docker. REST API and GraphQL `allRoutes` returned four existing routes. GraphQL `createRoute` created Bandung → Surabaya (10 Jam, 700 KM) as ID **5**, and `route(id: "5")` read the matching record back. This verifies the local Route REST API / GraphQL Gateway / SQLite integration, not production deployment or other legacy services. See the [Project IAE README](https://github.com/KahfiFauzan/Project-IAE) for the Windows setup and exact queries.
+
+The portfolio's GraphQL preview uses **synthetic browser-only data** to illustrate the query, mutation and read-back; it does not access the developer's localhost API or write to the real SQLite database.
