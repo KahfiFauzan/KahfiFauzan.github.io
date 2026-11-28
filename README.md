@@ -25,7 +25,7 @@ A personal portfolio connecting business analysis, enterprise architecture, soft
 | MoneyFlow | 2026 (development) | Flutter, Firebase, personal finance analytics | [Repository](https://github.com/KahfiFauzan/MoneyFlow) |
 | TicketMaster — Project IAE | 2025 (academic project) | Python, Flask, GraphQL, microservices | [Repository](https://github.com/KahfiFauzan/Project-IAE) |
 | Rexxaz Assistant v13 | 2026 (AI project) | JavaScript, Cloudflare Workers/KV, multi-provider AI and API integration | [Case study](https://kahfifauzan.github.io/#work) |
-| Infranexia KML Incident Assistant | Jul–Aug 2025 (internship prototype) | Node.js Telegram bot, telecom asset locations, cable-distance estimates, KML and CSV RAB | [Source](https://github.com/KahfiFauzan/BotKML) |
+| Bot KML | Jul–Aug 2025 (internship prototype) | Node.js Telegram bot, telecom asset locations, cable-distance estimates, KML and CSV RAB | [Source](https://github.com/KahfiFauzan/BotKML) |
 | DALANG — Daur Ulang Marketplace | 2025–2026 (team project) | Laravel, MySQL, recycled-product catalog and customer ordering, simulated QR checkout | [Repository](https://github.com/KahfiFauzan/DALANG_TIM_343_SI4610) |
 
 **KP Telkom repository history:** Fallout & Pelurusan development started in **June 2025**, during the June–August 2025 Infranexia internship. The earlier GitHub repository was deleted and the current `KP-Telkom2025` repository was re-uploaded on **27 November 2026**. The GitHub-created date reflects this later repository, not the start of the work.
@@ -60,6 +60,6 @@ Original career photographs, research diagrams and credential documents are incl
 
 
 
-## Infranexia KML Incident Assistant — limitations
+## Bot KML — limitations
 
 This is a source-grounded **internship prototype**, not production mapping or automated incident detection. The interactive portfolio viewer draws synthetic ODC/ODP labels and cable waypoints, demonstrates the impact of adding route points on estimated Haversine distances, and exports fictional KML placemarks. The original code uses Geoapify's OSM-bright static-map style; it does **not** automatically find the nearest real ODP/ODC or compute true cable lengths. The repository URL remains BotKML for link compatibility.

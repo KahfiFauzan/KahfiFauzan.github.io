@@ -1,11 +1,11 @@
 /*
- * Infranexia KML Incident Assistant: source-grounded, synthetic portfolio demo.
+ * Bot KML: source-grounded, synthetic portfolio demo.
  * No real ODP/ODC network data, real user locations, telegram requests or API calls.
  * Loaded after original projects and timeline; preserving original project indices.
  */
 const kmlProject = {
-  type: 'Internship prototype / Jul–Aug 2025',
-  title: 'Infranexia KML Incident Assistant',
+  type: 'Telecom mapping prototype / Jul–Aug 2025',
+  title: 'Bot KML',
   desc: 'Telegram-based proof of concept for placing ODC/ODP and other field assets, recording cable route waypoints, estimating distances, and preparing KML and CSV RAB reports.',
   tags: ['Node.js', 'Telegram Bot API', 'Geoapify / OSM', 'SQLite', 'KML', 'Haversine', 'CSV / RAB'],
   filter: 'integration',
@@ -93,7 +93,7 @@ function kmlExportSample(){
     }).join('')+'</Document></kml>';
   const blob=new Blob([kml],{type:'application/vnd.google-earth.kml+xml;charset=utf-8'});
   const url=URL.createObjectURL(blob);
-  const a=document.createElement('a');a.href=url;a.download='infranexia-kml-demo-synthetic.kml';
+  const a=document.createElement('a');a.href=url;a.download='bot-kml-demo-synthetic.kml';
   document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),2000);
 }
 const kmlPreviousDemo=renderDemo;
@@ -111,7 +111,7 @@ renderMode=function(){
 init();decorateProjects();
 const kmlCard=document.querySelectorAll('#projectCards .project')[kmlIndex];
 if(kmlCard){
-  kmlCard.id='infranexia-kml-project';
+  kmlCard.id='bot-kml-project';
   kmlCard.classList.add('kml-featured');
   const note=kmlCard.querySelector('.preview-label span:first-child');if(note)note.textContent='Source-based visual · Synthetic';
   const buttons=kmlCard.querySelectorAll('.actions button');
