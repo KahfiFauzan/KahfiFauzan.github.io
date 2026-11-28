@@ -44,9 +44,9 @@ function kmlHaversine(a,b){
 }
 function kmlDistance(points){return Math.round(points.slice(1).reduce((total,p,i)=>total+kmlHaversine(points[i],p),0));}
 function kmlDraw(){
+  content.innerHTML = '<div id="kmlInteractive"></div>';
   const root=document.getElementById('kmlInteractive');if(!root)return;
   const path=kmlRoutes[kmlState.route];
-  const escHtml=typeof esc==='function'?esc:(s=>String(s));
   const poly=path.map(p=>(p.x*7.5).toFixed(1)+','+(p.y*4.4).toFixed(1)).join(' ');
   const assetNodes=kmlInitial.map((p,i)=>{
     const cx=p.x*7.5,cy=p.y*4.4,isOdc=p.kind==='ODC';
