@@ -52,22 +52,23 @@ document.querySelectorAll('[data-filter]').forEach(b=>b.classList.toggle('active
 document.title=language==='id'?'Kahfi Fauzan Habibi — Portofolio':'Kahfi Fauzan Habibi — Portfolio';
 renderCards();if(active!==null)renderDetail(active);
 }
+function period(p){if(language==='en')return p.year;const replacements={'CURRENT PROJECT':'PROYEK BERJALAN','THESIS':'SKRIPSI','INTERNSHIP':'MAGANG','CAPSTONE':'PROYEK AKHIR','PERSONAL PROJECT':'PROYEK PRIBADI','ACADEMIC':'AKADEMIK','TEAM PROJECT':'PROYEK TIM','PROTOTYPE':'PROTOTIPE'};return p.year.replace(/CURRENT PROJECT|PERSONAL PROJECT|TEAM PROJECT|INTERNSHIP|CAPSTONE|PROTOTYPE|ACADEMIC|THESIS/g,word=>replacements[word]||word)}
 function renderCards(){
 const chosen=projects.filter(p=>filter==='all'||p.category===filter);
 $('#total').textContent=projects.length;
 $('#projectCount').textContent=chosen.length+' '+tr('of')+' '+projects.length;
 $('#projects').innerHTML=chosen.map(p=>{
-const v=p[language],isFeature=p.id==='lembarasmart',isProgress=!!p.status;
-return '<article class="work-card '+(isFeature?'featured-card':'')+'" id="'+esc(p.id)+'">'+
-'<button type="button" class="work-cover" data-project="'+esc(p.id)+'" aria-label="'+esc(tr('readMore')+': '+v.title)+'"><img src="'+esc(p.image)+'" alt="'+esc(v.title)+'" loading="lazy"><span class="cover-mark">'+(isProgress?esc(tr('active')):esc(p.year))+'</span><span class="cover-arrow" aria-hidden="true">↗</span></button>'+
-'<div class="work-copy"><div class="work-meta"><span>'+esc(p.year)+'</span><span>'+(isProgress?'<span class="status">'+esc(tr('progress'))+'</span>':esc(p.category.toUpperCase()))+'</span></div>'+
+const v=p[language],isFeature=p.id==='lembarasmart',isProgress=!!p.status,when=period(p);
+return '<article class="work-card '+(isFeature?'featured-card':'')+'" id="'+esc(p.id==='lembarasmart'?'lembarasmart-project':p.id)+'">'+
+'<button type="button" class="work-cover" data-project="'+esc(p.id)+'" aria-label="'+esc(tr('readMore')+': '+v.title)+'"><img src="'+esc(p.image)+'" alt="'+esc(v.title)+'" loading="lazy"><span class="cover-mark">'+(isProgress?esc(tr('active')):esc(when))+'</span><span class="cover-arrow" aria-hidden="true">↗</span></button>'+
+'<div class="work-copy"><div class="work-meta"><span>'+esc(when)+'</span><span>'+(isProgress?'<span class="status">'+esc(tr('progress'))+'</span>':esc(p.category.toUpperCase()))+'</span></div>'+
 '<h3><a href="#'+esc(p.id)+'" data-project="'+esc(p.id)+'">'+esc(v.title)+'</a></h3><p><strong>'+esc(v.subtitle)+'</strong><br>'+esc(v.desc)+'</p>'+
 '<div class="work-tags">'+p.tags.map(t=>'<span>'+esc(t)+'</span>').join('')+'</div><a class="underlined" style="margin-top:20px;align-self:flex-start" href="#'+esc(p.id)+'" data-project="'+esc(p.id)+'">'+esc(tr('readMore'))+' ↗</a></div></article>';
 }).join('');
 }
 function renderDetail(index){
-active=index;const p=projects[index],v=p[language];
-$('#detailBody').innerHTML='<div class="detail-body"><div class="work-meta"><span>'+esc(p.year)+'</span><span>'+(p.status?'<span class="status">'+esc(tr('progress'))+'</span>':esc(p.category.toUpperCase()))+'</span></div><h2 id="detailTitle">'+esc(v.title)+'</h2><p><strong>'+esc(v.subtitle)+'</strong></p><img src="'+esc(p.image)+'" alt="'+esc(v.title)+'"><p>'+esc(v.desc)+'</p>'+
+active=index;const p=projects[index],v=p[language],when=period(p);
+$('#detailBody').innerHTML='<div class="detail-body"><div class="work-meta"><span>'+esc(when)+'</span><span>'+(p.status?'<span class="status">'+esc(tr('progress'))+'</span>':esc(p.category.toUpperCase()))+'</span></div><h2 id="detailTitle">'+esc(v.title)+'</h2><p><strong>'+esc(v.subtitle)+'</strong></p><img src="'+esc(p.image)+'" alt="'+esc(v.title)+'"><p>'+esc(v.desc)+'</p>'+
 '<h3>'+esc(tr('context'))+'</h3><p>'+esc(v.context)+'</p>'+
 '<h3>'+esc(tr('contribution'))+'</h3><p>'+esc(v.contribution)+'</p>'+
 '<h3>'+esc(tr('outcome'))+'</h3><p>'+esc(v.outcome)+'</p>'+
