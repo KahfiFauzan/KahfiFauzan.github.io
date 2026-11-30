@@ -3,9 +3,63 @@
 'use strict';
 const ui={
 en:{
-navWork:'Work',navAbout:'About',navExperience:'Experience',navContact:'Contact',heroKicker:'INFORMATION SYSTEMS / SOFTWARE DEVELOPMENT',heroLead:'I design systems, connect ideas, and turn requirements into working software.',heroSub:'Information Systems graduate from Telkom University. Interested in business analysis, enterprise architecture, and application development.',explore:'Explore selected work',download:'Download CV',location:'BASED IN INDONESIA',gpa:'Academic GPA',graduate:'Telkom University Graduate',certified:'Enterprise Architecture Certified',featured:'Featured projects',workKicker:'03 / SELECTED WORK',workTitle:'Work worth sharing.',workIntro:'Selected academic projects, personal experiments, and internship work. Each case study explains its context, my contribution, and what is actually built.',all:'All projects',mobile:'Mobile',web:'Web',integration:'Integration',architecture:'Architecture',dateNote:'Project periods describe development work, not necessarily the date a repository was published on GitHub.',aboutKicker:'04 / ABOUT ME',aboutTitle:'Between process and product.',aboutLead:'I like understanding why a system needs to exist before deciding how to build it.',aboutText:'My Information Systems background bridges requirements analysis, enterprise architecture, APIs, and application development. I build software to learn and solve practical problems.',seeGithub:'See my GitHub',experienceKicker:'02 / EXPERIENCE',experienceTitle:'The journey so far.',experienceIntro:'Professional, organizational, and academic experience, documented with original photographs.',internTitle:'Software Developer Intern',internDesc:'Developed Laravel modules and integrated Telegram Bot API into telecom operational reporting workflows.',orgTitle:'Aspiration Commission Member',orgDesc:'Collected student aspirations, prepared reports and recommendations, and coordinated communication.',degreeTitle:'Bachelor of Information Systems',degreeDesc:'GPA 3.61/4.00. Researched TOGAF-based enterprise architecture for flood preparedness in village information systems.',credentialLabel:'CERTIFICATION',credentialTitle:'Certified Enterprise Architect — BNSP',credentialDesc:'National professional competency certification, issued November 2025.',viewCert:'View certificates ↗',researchLabel:'RESEARCH',researchTitle:'Enterprise Architecture for Flood Preparedness',researchDesc:'JUTIF / Accepted for publication. Expected in 2027; not yet published.',contactKicker:'05 / CONTACT',contactTitle:'Have something in mind?',contactText:'Open to software projects, internship opportunities, and technology collaborations.',elsewhere:'FIND ME ELSEWHERE',footer:'DESIGNED WITH PURPOSE, BUILT WITH CODE.',top:'BACK TO TOP ↑',caseLabel:'PROJECT NOTES / CASE STUDY',progress:'In Progress',active:'Under development',finished:'Project',showing:'showing',of:'of',context:'Context',contribution:'My contribution',outcome:'Current outcome',tools:'Technologies',source:'View source',demo:'Open interactive preview',soon:'Development is ongoing. This is not a claim that the full system is live.',noPreview:'No public live deployment is verified.',readMore:'View case study',moreWork:'View projects',close:'Close'
+heroTitleLine1:"Building systems,",
+heroTitleLine2:"not just screens.",
+heroSide:"Products, process, and useful software.",
+heroEyebrow:"SOFTWARE DEVELOPMENT • SYSTEM ANALYSIS",
+heroAvailability:"BASED IN INDONESIA · OPEN TO OPPORTUNITIES",
+navCredentials:"Credentials",
+certKicker:"01 / CREDENTIALS",
+certMainTitle:"Proof of practice.",
+certMainIntro:"Professional certification and hands-on experience, documented through original credentials.",
+certProfessional:"BNSP CERTIFICATION",
+certBNSPDesc:"National competency certification in Enterprise Architecture, issued 27 November 2025.",
+certInternship:"INTERNSHIP CERTIFICATE",
+certInternshipTitle:"Software Development Internship",
+certInternshipDesc:"Infranexia internship, June–August 2025. Certificate issued September 2025.",
+certView:"Enlarge certificate",
+certDownload:"Download original image",
+closeDemo:"Close demo",
+openFullDemo:"Open full demo",
+demoLoading:"An interactive browser preview using sample data.",
+internDetail1:"Developed and debugged Laravel/Livewire reporting screens for Fallout and Pelurusan operations.",
+internDetail2:"Integrated Telegram Bot API for guided field reporting and operational notifications.",
+internDetail3:"Prototyped Bot KML in Node.js for asset mapping and KML/CSV exports.",
+certHint:"Click a certificate to inspect it here—no separate page.",
+workPrompt:"Selected projects · live browser demos",
+experienceSubheading:"What I worked on",
+projectPreview:"Explore project",
+heroRole:"Information Systems Graduate · Software Developer",
+navWork:'Projects',navAbout:'About',navExperience:'Experience',navContact:'Contact',heroKicker:'INFORMATION SYSTEMS / SOFTWARE DEVELOPMENT',heroLead:'I design systems, connect ideas, and turn requirements into working software.',heroSub:'Information Systems graduate from Telkom University. Interested in business analysis, enterprise architecture, and application development.',explore:'Explore selected work',download:'Download CV',location:'BASED IN INDONESIA',gpa:'Academic GPA',graduate:'Telkom University Graduate',certified:'Enterprise Architecture Certified',featured:'Featured projects',workKicker:'03 / SELECTED WORK',workTitle:'Work worth sharing.',workIntro:'Selected academic projects, personal experiments, and internship work. Each case study explains its context, my contribution, and what is actually built.',all:'All projects',mobile:'Mobile',web:'Web',integration:'Integration',architecture:'Architecture',dateNote:'Project periods describe development work, not necessarily the date a repository was published on GitHub.',aboutKicker:'04 / ABOUT ME',aboutTitle:'Between process and product.',aboutLead:'I like understanding why a system needs to exist before deciding how to build it.',aboutText:'My Information Systems background bridges requirements analysis, enterprise architecture, APIs, and application development. I build software to learn and solve practical problems.',seeGithub:'See my GitHub',experienceKicker:'02 / EXPERIENCE',experienceTitle:'The journey so far.',experienceIntro:'Professional, organizational, and academic experience, documented with original photographs.',internTitle:'Software Developer Intern',internDesc:'Developed Laravel modules and integrated Telegram Bot API into telecom operational reporting workflows.',orgTitle:'Aspiration Commission Member',orgDesc:'Collected student aspirations, prepared reports and recommendations, and coordinated communication.',degreeTitle:'Bachelor of Information Systems',degreeDesc:'GPA 3.61/4.00. Researched TOGAF-based enterprise architecture for flood preparedness in village information systems.',credentialLabel:'CERTIFICATION',credentialTitle:'Certified Enterprise Architect — BNSP',credentialDesc:'National professional competency certification, issued November 2025.',viewCert:'View certificates ↗',researchLabel:'RESEARCH',researchTitle:'Enterprise Architecture for Flood Preparedness',researchDesc:'JUTIF / Accepted for publication. Expected in 2027; not yet published.',contactKicker:'05 / CONTACT',contactTitle:'Have something in mind?',contactText:'Open to software projects, internship opportunities, and technology collaborations.',elsewhere:'FIND ME ELSEWHERE',footer:'DESIGNED WITH PURPOSE, BUILT WITH CODE.',top:'BACK TO TOP ↑',caseLabel:'PROJECT NOTES / CASE STUDY',progress:'In Progress',active:'Under development',finished:'Project',showing:'showing',of:'of',context:'Context',contribution:'My contribution',outcome:'Current outcome',tools:'Technologies',source:'View source',demo:'Open interactive preview',soon:'Development is ongoing. This is not a claim that the full system is live.',noPreview:'No public live deployment is verified.',readMore:'View case study',moreWork:'View projects',close:'Close'
 },
 id:{
+heroTitleLine1:"Membangun sistem,",
+heroTitleLine2:"bukan cuma tampilan.",
+heroSide:"Produk, proses, dan perangkat lunak yang berguna.",
+heroEyebrow:"SOFTWARE DEVELOPMENT • ANALISIS SISTEM",
+heroAvailability:"BERDOMISILI DI INDONESIA · TERBUKA UNTUK PELUANG",
+navCredentials:"Sertifikasi",
+certKicker:"01 / SERTIFIKASI",
+certMainTitle:"Bukti kompetensi.",
+certMainIntro:"Sertifikasi profesional dan pengalaman praktik, ditampilkan bersama dokumen aslinya.",
+certProfessional:"SERTIFIKASI BNSP",
+certBNSPDesc:"Sertifikasi kompetensi nasional di bidang Enterprise Architecture, terbit 27 November 2025.",
+certInternship:"SERTIFIKAT MAGANG",
+certInternshipTitle:"Magang Software Development",
+certInternshipDesc:"Magang di Infranexia, Juni–Agustus 2025. Sertifikat terbit September 2025.",
+certView:"Perbesar sertifikat",
+certDownload:"Unduh gambar asli",
+closeDemo:"Tutup demo",
+openFullDemo:"Buka demo satu halaman",
+demoLoading:"Preview interaktif dengan data contoh.",
+internDetail1:"Mengembangkan dan memperbaiki tampilan pelaporan Fallout dan Pelurusan menggunakan Laravel/Livewire.",
+internDetail2:"Mengintegrasikan Telegram Bot API untuk pelaporan terpandu dan notifikasi operasional.",
+internDetail3:"Membuat prototipe Bot KML berbasis Node.js untuk pemetaan aset dan ekspor KML/CSV.",
+certHint:"Klik sertifikat untuk melihat ukurannya lebih besar tanpa pindah halaman.",
+workPrompt:"Pilihan proyek · demo browser interaktif",
+experienceSubheading:"Pekerjaan yang saya lakukan",
+projectPreview:"Jelajahi proyek",
+heroRole:"Lulusan Sistem Informasi · Software Developer",
 navWork:'Proyek',navAbout:'Tentang',navExperience:'Pengalaman',navContact:'Kontak',heroKicker:'SISTEM INFORMASI / PENGEMBANGAN PERANGKAT LUNAK',heroLead:'Saya merancang sistem, menghubungkan ide, dan mengubah kebutuhan menjadi aplikasi yang bisa digunakan.',heroSub:'Lulusan Sistem Informasi Telkom University. Memiliki minat pada analisis bisnis, arsitektur enterprise, dan pengembangan aplikasi.',explore:'Jelajahi proyek',download:'Unduh CV',location:'BERDOMISILI DI INDONESIA',gpa:'IPK Akademik',graduate:'Lulusan Telkom University',certified:'Sertifikasi Enterprise Architecture',featured:'Proyek Pilihan',workKicker:'03 / KARYA PILIHAN',workTitle:'Proyek yang saya kerjakan.',workIntro:'Kumpulan proyek akademik, eksperimen pribadi, dan pengalaman magang. Setiap studi kasus menjelaskan latar belakang, kontribusi saya, serta hasil yang benar-benar dikerjakan.',all:'Semua proyek',mobile:'Mobile',web:'Website',integration:'Integrasi',architecture:'Arsitektur',dateNote:'Periode proyek menunjukkan masa pengembangan, bukan selalu tanggal repository pertama kali diunggah ke GitHub.',aboutKicker:'04 / TENTANG SAYA',aboutTitle:'Antara proses dan produk.',aboutLead:'Saya senang memahami alasan sebuah sistem dibutuhkan sebelum menentukan cara membangunnya.',aboutText:'Latar belakang Sistem Informasi membantu saya menghubungkan analisis kebutuhan, arsitektur enterprise, API, dan pengembangan aplikasi. Saya membuat proyek untuk belajar dan memecahkan masalah nyata.',seeGithub:'Lihat GitHub saya',experienceKicker:'02 / PENGALAMAN',experienceTitle:'Perjalanan sejauh ini.',experienceIntro:'Pengalaman profesional, organisasi, dan akademik yang didokumentasikan melalui foto asli.',internTitle:'Magang Software Developer',internDesc:'Mengembangkan modul Laravel dan mengintegrasikan Telegram Bot API ke alur pelaporan operasional telekomunikasi.',orgTitle:'Anggota Komisi Aspirasi',orgDesc:'Mengumpulkan aspirasi mahasiswa, menyusun laporan dan rekomendasi, serta membantu koordinasi komunikasi.',degreeTitle:'Sarjana Sistem Informasi',degreeDesc:'Lulus dengan IPK 3,61/4,00. Meneliti arsitektur enterprise berbasis TOGAF untuk kesiapsiagaan banjir pada sistem informasi desa.',credentialLabel:'SERTIFIKASI',credentialTitle:'Certified Enterprise Architect — BNSP',credentialDesc:'Sertifikasi kompetensi profesi nasional, diterbitkan November 2025.',viewCert:'Lihat sertifikat ↗',researchLabel:'PENELITIAN',researchTitle:'Arsitektur Enterprise untuk Kesiapsiagaan Banjir',researchDesc:'JUTIF / Diterima untuk publikasi. Diperkirakan terbit 2027; belum diterbitkan.',contactKicker:'05 / KONTAK',contactTitle:'Punya ide untuk didiskusikan?',contactText:'Terbuka untuk proyek pengembangan aplikasi, kesempatan magang, dan kolaborasi teknologi.',elsewhere:'TEMUKAN SAYA DI',footer:'DIRANCANG DENGAN TUJUAN, DIBANGUN DENGAN KODE.',top:'KEMBALI KE ATAS ↑',caseLabel:'CATATAN PROYEK / STUDI KASUS',progress:'Dalam Pengembangan',active:'Masih dikembangkan',finished:'Proyek',showing:'menampilkan',of:'dari',context:'Latar belakang',contribution:'Kontribusi saya',outcome:'Hasil saat ini',tools:'Teknologi',source:'Lihat kode',demo:'Buka preview interaktif',soon:'Pengembangan masih berlangsung. Sistem lengkap belum dinyatakan siap digunakan.',noPreview:'Belum ada deployment publik yang terverifikasi.',readMore:'Lihat studi kasus',moreWork:'Lihat proyek',close:'Tutup'
 }};
 const projects=[
@@ -46,7 +100,7 @@ const $=s=>document.querySelector(s);const esc=s=>String(s??'').replace(/[&<>"']
 const tr=k=>ui[language][k]||k;
 function translate(){
 document.documentElement.lang=language;
-document.querySelectorAll('[data-t]').forEach(el=>{el.textContent=tr(el.dataset.t)});
+document.querySelectorAll('[data-t]').forEach(el=>{const key=el.dataset.t;if(Object.prototype.hasOwnProperty.call(ui[language],key))el.textContent=ui[language][key]});
 document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.lang===language)));
 document.querySelectorAll('[data-filter]').forEach(b=>b.classList.toggle('active',b.dataset.filter===filter));
 document.title=language==='id'?'Kahfi Fauzan Habibi — Portofolio':'Kahfi Fauzan Habibi — Portfolio';
@@ -85,22 +139,27 @@ $('#detailBody').innerHTML='<div class="detail-body"><div class="work-meta"><spa
 const demoDialog=document.getElementById('demoDialog');
 const demoFrame=document.getElementById('demoFrame');
 function openPortfolioDemo(id){
-const p=projects.find(x=>x.id===id);if(!p)return;
-const target=p.id==='lembarasmart'?'lembarasmart-demo.html'
-:p.id==='siakang'?'siakang.html?embedded=1#demo'
-:p.preview!==undefined&&p.preview!==null?'explorer.html?embedded=1&project='+encodeURIComponent(p.preview)+'&view=demo':null;
-if(!target)return;
-document.getElementById('demoHeading').textContent=p[language].title+' — '+(language==='id'?'Demo interaktif':'Interactive preview');
-document.getElementById('demoDescription').textContent=p.id==='lembarasmart'?(language==='id'?'Simulasi lokal; bukan aplikasi produksi.':'Local concept simulation; not a live application.'):
-(language==='id'?'Demo dalam halaman tanpa berpindah website.':'Try the demo without leaving the portfolio.');
-demoFrame.src=target;
-demoDialog.showModal();
+  const p=projects.find(x=>x.id===id);if(!p)return;
+  const embedded=p.id==='lembarasmart'?'lembarasmart-demo.html':
+    p.id==='siakang'?'siakang.html?embedded=1#demo':
+    p.preview!==undefined&&p.preview!==null?'explorer.html?embedded=1&project='+encodeURIComponent(p.preview)+'&view=demo':null;
+  const direct=p.id==='lembarasmart'?'lembarasmart-demo.html':
+    p.id==='siakang'?'siakang.html#demo':
+    p.preview!==undefined&&p.preview!==null?'explorer.html?project='+encodeURIComponent(p.preview)+'&view=demo':null;
+  if(!embedded)return;
+  document.getElementById('demoHeading').textContent=p[language].title+' · '+(language==='id'?'Demo interaktif':'Interactive demo');
+  document.getElementById('demoDescription').textContent=tr('demoLoading');
+  const full=document.getElementById('fullDemoLink');
+  if(full){full.href=direct;full.textContent=tr('openFullDemo')+' ↗';}
+  if(demoDialog.open)demoDialog.close();
+  demoFrame.src=embedded;
+  demoDialog.showModal();
 }
 function openCaseStudy(id){
 if(id!=='siakang')return;
 document.getElementById('demoHeading').textContent=language==='id'?'SIAKANG — Studi kasus skripsi':'SIAKANG — Thesis case study';
 document.getElementById('demoDescription').textContent=language==='id'?'Studi kasus dalam tampilan portofolio.':'Read the case study without leaving the portfolio.';
-demoFrame.src='siakang.html?embedded=1';
+demoFrame.src='siakang.html?embedded=1';const full=document.getElementById('fullDemoLink');if(full){full.href='siakang.html';full.textContent=tr('openFullDemo')+' ↗';}
 if(document.getElementById('detail').open)document.getElementById('detail').close();
 if(!demoDialog.open)demoDialog.showModal();
 }
@@ -117,5 +176,23 @@ const projectLink=e.target.closest('[data-project]');if(projectLink){e.preventDe
 });
 $('#closeDetail').onclick=()=>$('#detail').close();
 $('#detail').addEventListener('click',e=>{if(e.target===$('#detail'))$('#detail').close()});
+
+const certDialog=document.getElementById('certificateDialog');
+const certs={
+  bnsp:{src:'assets/media/preview-18.jpg',name:'BNSP — Certified Enterprise Architect'},
+  internship:{src:'assets/media/preview-19.jpg',name:'Infranexia — Internship Certificate'}
+};
+document.addEventListener('click',e=>{
+  const btn=e.target.closest('[data-certificate]');
+  if(!btn||!certDialog)return;
+  const cert=certs[btn.dataset.certificate];if(!cert)return;
+  document.getElementById('certificateTitle').textContent=cert.name;
+  const img=document.getElementById('certificateImage');img.src=cert.src;img.alt=cert.name;
+  const link=document.getElementById('certificateOriginal');link.href=cert.src;link.textContent=tr('certDownload')+' ↓';
+  if(!certDialog.open)certDialog.showModal();
+});
+document.getElementById('closeCertificate')?.addEventListener('click',()=>certDialog.close());
+certDialog?.addEventListener('click',e=>{if(e.target===certDialog)certDialog.close()});
+
 translate();
 })();
