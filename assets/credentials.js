@@ -11,7 +11,9 @@
       certInternship:'INTERNSHIP COMPLETION',
       certInternshipTitle:'Software Development Internship',
       certInternshipDesc:'Internship completed between 23 June and 29 August 2025. Certificate issued 3 September 2025.',
-      certView:'View original certificate',
+      certView:'Enlarge certificate',
+      certDownload:'Download certificate ↓',
+      closeDemo:'Close',
       internDetail1:'Developed and debugged Laravel/Livewire reporting screens for Fallout and Pelurusan work orders.',
       internDetail2:'Integrated Telegram Bot API for guided field reporting and operational notifications.',
       internDetail3:'Built a Node.js Bot KML prototype for ODC/ODP mapping, route waypoints, and KML/CSV exports.'
@@ -26,7 +28,9 @@
       certInternship:'SERTIFIKAT MAGANG',
       certInternshipTitle:'Magang Software Development',
       certInternshipDesc:'Magang 23 Juni hingga 29 Agustus 2025. Sertifikat diterbitkan 3 September 2025.',
-      certView:'Lihat sertifikat asli',
+      certView:'Perbesar sertifikat',
+      certDownload:'Unduh sertifikat ↓',
+      closeDemo:'Tutup',
       internDetail1:'Mengembangkan dan memperbaiki tampilan laporan Fallout dan Pelurusan menggunakan Laravel/Livewire.',
       internDetail2:'Mengintegrasikan Telegram Bot API untuk pelaporan lapangan dan notifikasi operasional.',
       internDetail3:'Mengembangkan prototipe Bot KML berbasis Node.js untuk pemetaan ODC/ODP, waypoint, dan ekspor KML/CSV.'
@@ -60,7 +64,7 @@
     document.getElementById('certificateTitle').textContent=c.name;
     const img=document.getElementById('certificateImage');img.src=c.src;img.alt=c.name;
     document.getElementById('certificateOriginal').href=c.src;
-    dialog.showModal();
+    if(!dialog.open)dialog.showModal();
   });
   close.addEventListener('click',()=>dialog.close());
   dialog.addEventListener('click',event=>{if(event.target===dialog)dialog.close()});
