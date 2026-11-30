@@ -1,0 +1,32 @@
+/* Editorial polish: quieter typography, less generic AI-template styling. */
+:root { --ink:#17304c; --muted:#5d6b7c; --blue:#275a8e; --navy:#183750; --line:#e1e7ec; --pale:#f3f6f8; --bg:#f6f8fa; }
+body { font-family:Inter,"Segoe UI",Arial,sans-serif; letter-spacing:-.006em; }
+h1,h2,h3 { letter-spacing:-.04em; }
+.hero { background:#f4f7fa; }
+.hero h1 span { color:#4a789c; }
+.top { background:rgba(255,255,255,.96); }
+.btn { border-radius:6px; box-shadow:none; }
+.project,.credential,.career-card,.github-repo { box-shadow:none; border-radius:9px; }
+.profile { border-radius:9px; box-shadow:none; }
+.profile img { border-radius:5px; }
+.tag { border-radius:4px; }
+.featured-spotlight.lembara-spotlight { background:#eaf0f4; border:1px solid #d7e1e8; color:#1d3c53; border-radius:9px; box-shadow:none; }
+.lembara-spotlight .spotlight-kicker { color:#406986; }
+.lembara-spotlight .spotlight-copy p { color:#52697a; }
+.lembara-card { scroll-margin-top:100px; }
+.lembara-visual { min-height:320px; background:#19374c; color:#ecf1f3; padding:24px; display:flex; flex-direction:column; justify-content:space-between; overflow:hidden; }
+.lembara-visual-header,.lembara-visual-footer { display:flex; justify-content:space-between; align-items:center; gap:12px; font-size:11px; letter-spacing:.07em; font-weight:600; }
+.lembara-visual-dot { color:#b1d8c5; font-size:10px; letter-spacing:0; }
+.lembara-visual-footer { opacity:.62; font-size:10px; }
+.lembara-book-stack { display:flex; gap:9px; justify-content:center; align-items:flex-end; height:150px; transform:rotate(-7deg); }
+.lembara-book-stack i { display:block; width:37px; height:125px; border-radius:3px 5px 5px 3px; border-left:5px solid #ffffff25; background:#b4c2b2; box-shadow:inset -3px 0 #00000016; }
+.lembara-book-stack i:nth-child(2) { height:146px; background:#e6c69d; }
+.lembara-book-stack i:nth-child(3) { height:113px; background:#8ba7b7; }
+.lembara-book-stack i:nth-child(4) { height:135px; background:#c08d7f; }
+.lembara-status { display:inline-flex; align-items:center; vertical-align:middle; border:1px solid #c5d7c8; background:#e9f3e9; color:#3c6746; font-weight:700; font-size:11px; padding:5px 9px; border-radius:4px; white-space:nowrap; letter-spacing:0; }
+.lembara-card h3 .lembara-status { margin-left:8px; }
+.lembara-progress { margin-top:18px; border-top:1px solid var(--line); padding-top:14px; display:flex; flex-direction:column; gap:4px; font-size:13px; }
+.lembara-progress strong { color:var(--navy); }
+.lembara-progress span,.lembara-footnote { color:var(--muted); }
+.lembara-footnote { margin-top:10px; font-size:12px; }
+@media(max-width:700px) { .lembara-visual { min-height:250px; } .lembara-book-stack { height:120px; transform:scale(.8) rotate(-7deg); } .lembara-card h3 .lembara-status { margin-top:8px; } }
