@@ -59,11 +59,17 @@ $('#total').textContent=projects.length;
 $('#projectCount').textContent=chosen.length+' '+tr('of')+' '+projects.length;
 $('#projects').innerHTML=chosen.map(p=>{
 const v=p[language],isFeature=p.id==='lembarasmart',isProgress=!!p.status,when=period(p);
-return '<article class="work-card '+(isFeature?'featured-card':'')+'" id="'+esc(p.id==='lembarasmart'?'lembarasmart-project':p.id)+'">'+
-'<button type="button" class="work-cover" data-project="'+esc(p.id)+'" aria-label="'+esc(tr('readMore')+': '+v.title)+'"><img src="'+esc(p.image)+'" alt="'+esc(v.title)+'" loading="lazy"><span class="cover-mark">'+(isProgress?esc(tr('active')):esc(when))+'</span><span class="cover-arrow" aria-hidden="true">↗</span></button>'+
+const title=esc(v.title);
+const visual=isFeature
+?'<img src="assets/lembarasmart-icon.svg?v=7" alt="LembaraSmart icon" loading="lazy"><div class="card-visual-name"><img src="assets/lembarasmart-icon.svg?v=7" alt="">Lembara<span style="color:#377da5">Smart</span></div>'
+:'<img src="'+esc(p.image)+'" alt="'+title+'" loading="lazy">';
+return '<article class="work-card '+(isFeature?'featured-card':'')+'" id="'+esc(isFeature?'lembarasmart-project':p.id)+'">'+
+'<button type="button" class="work-cover" data-demo="'+esc(p.id)+'" aria-label="'+esc((language==='id'?'Coba demo ':'Try demo ')+v.title)+'">'+visual+'<span class="cover-mark">'+(isProgress?esc(tr('active')):esc(when))+'</span><span class="cover-arrow" aria-hidden="true">↗</span></button>'+
 '<div class="work-copy"><div class="work-meta"><span>'+esc(when)+'</span><span>'+(isProgress?'<span class="status">'+esc(tr('progress'))+'</span>':esc(p.category.toUpperCase()))+'</span></div>'+
-'<h3><a href="#'+esc(p.id)+'" data-project="'+esc(p.id)+'">'+esc(v.title)+'</a></h3><p><strong>'+esc(v.subtitle)+'</strong><br>'+esc(v.desc)+'</p>'+
-'<div class="work-tags">'+p.tags.map(t=>'<span>'+esc(t)+'</span>').join('')+'</div><a class="underlined" style="margin-top:20px;align-self:flex-start" href="#'+esc(p.id)+'" data-project="'+esc(p.id)+'">'+esc(tr('readMore'))+' ↗</a></div></article>';
+'<h3>'+title+'</h3><p><strong>'+esc(v.subtitle)+'</strong><br>'+esc(v.desc)+'</p>'+
+'<div class="work-tags">'+p.tags.map(tag=>'<span>'+esc(tag)+'</span>').join('')+'</div>'+
+'<div class="card-buttons"><button class="demo-button" type="button" data-demo="'+esc(p.id)+'">'+(language==='id'?'Coba Demo':'Try Demo')+' ↗</button><button type="button" data-project="'+esc(p.id)+'">'+esc(tr('readMore'))+' →</button></div>'+
+'</div></article>';
 }).join('');
 }
 function renderDetail(index){
@@ -76,7 +82,26 @@ $('#detailBody').innerHTML='<div class="detail-body"><div class="work-meta"><spa
 '<div class="detail-links">'+(p.id==='siakang'?'<a href="siakang.html">'+(language==='id'?'Buka studi kasus skripsi & simulasi':'Explore thesis case study & simulation')+' ↗</a><a href="siakang.html#demo">'+esc(tr('demo'))+' ↗</a>':(p.preview!==null&&p.preview!==undefined?'<a href="explorer.html?project='+p.preview+'&view=gallery" target="_blank" rel="noopener noreferrer">'+esc(tr('demo'))+' ↗</a>':''))+
 (p.repo?'<a target="_blank" rel="noopener noreferrer" href="https://github.com/KahfiFauzan/'+encodeURIComponent(p.repo)+'">'+esc(tr('source'))+' ↗</a>':'')+'</div></div>';
 }
+const demoDialog=document.getElementById('demoDialog');
+const demoFrame=document.getElementById('demoFrame');
+function openPortfolioDemo(id){
+const p=projects.find(x=>x.id===id);if(!p)return;
+const target=p.id==='lembarasmart'?'lembarasmart-demo.html'
+:p.id==='siakang'?'siakang.html#demo'
+:p.preview!==undefined&&p.preview!==null?'explorer.html?project='+encodeURIComponent(p.preview)+'&view=demo':null;
+if(!target)return;
+document.getElementById('demoHeading').textContent=p[language].title+' — '+(language==='id'?'Demo interaktif':'Interactive preview');
+document.getElementById('demoDescription').textContent=p.id==='lembarasmart'?(language==='id'?'Simulasi lokal; bukan aplikasi produksi.':'Local concept simulation; not a live application.'):
+(language==='id'?'Demo dalam halaman tanpa berpindah website.':'Try the demo without leaving the portfolio.');
+demoFrame.src=target;
+demoDialog.showModal();
+}
+document.getElementById('closeDemo').addEventListener('click',()=>demoDialog.close());
+demoDialog.addEventListener('close',()=>demoFrame.removeAttribute('src'));
+demoDialog.addEventListener('click',e=>{if(e.target===demoDialog)demoDialog.close()});
+
 document.addEventListener('click',e=>{
+const demo=e.target.closest('[data-demo]');if(demo){e.preventDefault();openPortfolioDemo(demo.dataset.demo);return}
 const lang=e.target.closest('[data-lang]');if(lang){language=lang.dataset.lang;try{localStorage.setItem('kfh-language',language)}catch(err){}translate();return}
 const button=e.target.closest('[data-filter]');if(button){filter=button.dataset.filter;translate();return}
 const projectLink=e.target.closest('[data-project]');if(projectLink){e.preventDefault();const i=projects.findIndex(p=>p.id===projectLink.dataset.project);if(i!==-1){renderDetail(i);if(!$('#detail').open)$('#detail').showModal();}return}
