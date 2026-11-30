@@ -79,7 +79,7 @@ $('#detailBody').innerHTML='<div class="detail-body"><div class="work-meta"><spa
 '<h3>'+esc(tr('contribution'))+'</h3><p>'+esc(v.contribution)+'</p>'+
 '<h3>'+esc(tr('outcome'))+'</h3><p>'+esc(v.outcome)+'</p>'+
 '<h3>'+esc(tr('tools'))+'</h3><div class="work-tags">'+p.tags.map(t=>'<span>'+esc(t)+'</span>').join('')+'</div>'+
-'<div class="detail-links">'+(p.id==='siakang'?'<a href="siakang.html">'+(language==='id'?'Buka studi kasus skripsi & simulasi':'Explore thesis case study & simulation')+' ↗</a><a href="siakang.html#demo">'+esc(tr('demo'))+' ↗</a>':(p.preview!==null&&p.preview!==undefined?'<a href="explorer.html?project='+p.preview+'&view=gallery" target="_blank" rel="noopener noreferrer">'+esc(tr('demo'))+' ↗</a>':''))+
+'<div class="detail-links"><button class="detail-demo-button" type="button" data-demo="'+esc(p.id)+'">'+esc(tr('demo'))+' ↗</button>'+(p.id==='siakang'?'<button class="detail-demo-button secondary" type="button" data-study="siakang">'+(language==='id'?'Lihat studi kasus lengkap':'View full thesis case study')+' →</button>':'')+
 (p.repo?'<a target="_blank" rel="noopener noreferrer" href="https://github.com/KahfiFauzan/'+encodeURIComponent(p.repo)+'">'+esc(tr('source'))+' ↗</a>':'')+'</div></div>';
 }
 const demoDialog=document.getElementById('demoDialog');
@@ -87,8 +87,8 @@ const demoFrame=document.getElementById('demoFrame');
 function openPortfolioDemo(id){
 const p=projects.find(x=>x.id===id);if(!p)return;
 const target=p.id==='lembarasmart'?'lembarasmart-demo.html'
-:p.id==='siakang'?'siakang.html#demo'
-:p.preview!==undefined&&p.preview!==null?'explorer.html?project='+encodeURIComponent(p.preview)+'&view=demo':null;
+:p.id==='siakang'?'siakang.html?embedded=1#demo'
+:p.preview!==undefined&&p.preview!==null?'explorer.html?embedded=1&project='+encodeURIComponent(p.preview)+'&view=demo':null;
 if(!target)return;
 document.getElementById('demoHeading').textContent=p[language].title+' — '+(language==='id'?'Demo interaktif':'Interactive preview');
 document.getElementById('demoDescription').textContent=p.id==='lembarasmart'?(language==='id'?'Simulasi lokal; bukan aplikasi produksi.':'Local concept simulation; not a live application.'):
@@ -96,12 +96,21 @@ document.getElementById('demoDescription').textContent=p.id==='lembarasmart'?(la
 demoFrame.src=target;
 demoDialog.showModal();
 }
+function openCaseStudy(id){
+if(id!=='siakang')return;
+document.getElementById('demoHeading').textContent=language==='id'?'SIAKANG — Studi kasus skripsi':'SIAKANG — Thesis case study';
+document.getElementById('demoDescription').textContent=language==='id'?'Studi kasus dalam tampilan portofolio.':'Read the case study without leaving the portfolio.';
+demoFrame.src='siakang.html?embedded=1';
+if(document.getElementById('detail').open)document.getElementById('detail').close();
+if(!demoDialog.open)demoDialog.showModal();
+}
 document.getElementById('closeDemo').addEventListener('click',()=>demoDialog.close());
 demoDialog.addEventListener('close',()=>demoFrame.removeAttribute('src'));
 demoDialog.addEventListener('click',e=>{if(e.target===demoDialog)demoDialog.close()});
 
 document.addEventListener('click',e=>{
-const demo=e.target.closest('[data-demo]');if(demo){e.preventDefault();openPortfolioDemo(demo.dataset.demo);return}
+const study=e.target.closest('[data-study]');if(study){e.preventDefault();openCaseStudy(study.dataset.study);return}
+const demo=e.target.closest('[data-demo]');if(demo){e.preventDefault();if(document.getElementById('detail').open)document.getElementById('detail').close();openPortfolioDemo(demo.dataset.demo);return}
 const lang=e.target.closest('[data-lang]');if(lang){language=lang.dataset.lang;try{localStorage.setItem('kfh-language',language)}catch(err){}translate();return}
 const button=e.target.closest('[data-filter]');if(button){filter=button.dataset.filter;translate();return}
 const projectLink=e.target.closest('[data-project]');if(projectLink){e.preventDefault();const i=projects.findIndex(p=>p.id===projectLink.dataset.project);if(i!==-1){renderDetail(i);if(!$('#detail').open)$('#detail').showModal();}return}
