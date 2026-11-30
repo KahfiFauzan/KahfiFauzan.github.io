@@ -17,3 +17,11 @@ footer{background:#112d41;color:#c0d1db}.footer a:hover{color:#fff}
 .demo-dialog{width:min(1120px,calc(100vw - 22px));height:min(92vh,950px);max-height:95vh;padding:0;border:1px solid #d0e2eb;background:#fff;box-shadow:0 22px 85px #102b4140}.demo-dialog::backdrop{background:#0a1b2bc9;backdrop-filter:blur(4px)}.demo-dialog .demo-top{display:flex;align-items:center;justify-content:space-between;gap:15px;border-bottom:1px solid #d9e5eb;padding:14px 18px}.demo-top strong{font:750 15px Manrope;color:#1a3d54}.demo-top small{display:block;font-size:11px;color:#637e8e}.demo-top button{border:1px solid #d6e2e8;background:#f6f9fb;color:#1b4a62;font-size:13px;padding:7px 13px;font-weight:800}.demo-dialog iframe{display:block;border:0;width:100%;height:calc(100% - 68px);background:#f8fbfc}
 @media(max-width:800px){.work-card.featured-card{grid-template-columns:1fr 1fr}.featured-card .work-copy{padding:24px}.featured-card .work-cover{min-height:300px}}
 @media(max-width:650px){.work-grid{grid-template-columns:1fr}.work-card.featured-card{grid-column:auto;display:flex;flex-direction:column}.featured-card .work-cover{min-height:0;height:215px}.featured-card .work-copy{padding:23px}.card-visual-name{font-size:29px}.card-visual-name img{width:48px;height:48px}.work-card .work-cover{height:215px}.demo-dialog{height:93vh}.demo-dialog iframe{height:calc(100% - 65px)}}
+
+/* LembaraSmart: wordmark is genuine HTML text and never cropped. */
+.featured-card .work-cover{display:flex;justify-content:center;align-items:center;background:#e5f0f6;min-width:0;overflow:hidden}
+.featured-card .work-cover > img{display:none}
+.featured-card .card-visual-name{position:static;inset:auto;width:100%;justify-content:center;gap:17px;padding:18px;font-size:clamp(28px,3vw,42px);line-height:1.14;white-space:nowrap;min-width:0}
+.featured-card .card-visual-name img{width:70px;height:70px;flex:0 0 70px;background:transparent;border-radius:13px;object-fit:contain}
+.featured-card .cover-mark{z-index:2}.featured-card .cover-arrow{z-index:2}
+@media(max-width:650px){.featured-card .card-visual-name{font-size:clamp(22px,6.2vw,34px);gap:9px;padding:10px}.featured-card .card-visual-name img{width:49px;height:49px;flex-basis:49px}}
