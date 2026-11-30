@@ -1,0 +1,43 @@
+/* V2 restrained developer portfolio layout. Keeps original photos, case studies and interactive projects. */
+:root{--paper:#f7f9fb;--ink:#152e41;--soft:#64798a;--blue:#2b6e99;--rule:#dce6ec;--deep:#153951}
+body{background:#f7f9fb;color:#152e41}
+.site-header{background:#f9fbfded;border-bottom:1px solid #dce6ec}
+.hero{position:relative;min-height:530px;padding-top:80px;padding-bottom:80px;gap:9%}
+.hero h1{font-size:clamp(67px,7.6vw,106px);letter-spacing:-.082em;margin:10px 0 5px}
+.hero h1 em{color:#417ca5}
+.hero .eyebrow{font-size:10px;letter-spacing:.2em}
+.hero-role{color:#467794;font:700 12px/1.5 Manrope;letter-spacing:.055em;margin:0 0 30px}
+.hero .rule{margin:0 0 25px;width:45px}
+.hero-lead{font-size:clamp(22px,2.45vw,31px)}
+.hero-portrait{max-width:340px;padding:8px;background:#dfeaf0;transform:translateY(9px)}
+.stat-grid strong{font-weight:750}
+.section-heading h2{letter-spacing:-.068em;font-size:clamp(39px,4.6vw,59px)}
+.credential-feature{background:#f0f5f8}
+.credential-feature .section{padding-block:57px 68px}
+.cert-feature-grid{gap:17px}
+.cert-feature-card{grid-template-columns:40% 60%;min-height:255px;background:#fff;border:1px solid #e0e8ec}
+.cert-photo{background:#f6f9fa}
+.cert-photo img{max-height:208px}
+.cert-info{padding:21px;min-width:0}
+.cert-info h3{font-size:20px;line-height:1.25}
+.cert-topline{font-size:9px;margin-bottom:14px}
+.cert-info p{font-size:12px}
+.work-grid{gap:28px}
+.work-card{border-radius:3px}
+.work-card .work-copy{padding:24px 24px 28px}
+.work-card.featured-card{background:#fff}
+.featured-card .work-cover{background:#e7f2f7}
+.featured-card .work-copy{padding:35px}
+.card-buttons button{border-radius:3px}
+.card-buttons .demo-button{background:#16435e;border-color:#16435e}
+#experience .timeline article{grid-template-columns:145px minmax(0,1fr);gap:27px}
+#experience .timeline img{width:145px;height:133px;object-fit:cover}
+#experience .timeline article h3{font-size:22px}
+.experience-points{font-size:13px}
+.contact{background:#173c57}
+.demo-dialog .demo-top{gap:12px}
+.full-demo-link{padding:9px 12px;margin-left:auto;border:1px solid #bfd6e5;background:#ecf5fa;color:#235c7c;font-size:11px;font-weight:800;white-space:nowrap}
+.full-demo-link:hover{background:#dbeef8}
+@media(max-width:850px){.hero{min-height:450px}.hero-portrait{max-width:275px}.cert-feature-card{grid-template-columns:1fr}.cert-photo{height:212px;border-right:0;border-bottom:1px solid #dce7ed}.cert-photo img{max-height:184px}.cert-info{padding:18px}.cert-feature-grid{gap:12px}}
+@media(max-width:650px){.hero{padding-block:50px;gap:27px}.hero h1{font-size:clamp(56px,12vw,76px)}.hero-portrait{max-width:285px}.cert-feature-grid{grid-template-columns:1fr}.cert-feature-card{grid-template-columns:37% 63%}.cert-photo{height:auto;min-height:230px;border-bottom:0;border-right:1px solid #dce7ed}.cert-photo img{max-height:190px}.cert-info h3{font-size:18px}.cert-info{padding:15px}#experience .timeline article{grid-template-columns:100px minmax(0,1fr);gap:13px}#experience .timeline img{width:100px;height:105px}.full-demo-link{padding:7px;font-size:10px}.demo-top strong{font-size:12px!important}.demo-top small{font-size:10px!important}}
+@media(max-width:420px){.cert-feature-card{grid-template-columns:1fr}.cert-photo{min-height:200px;border-right:0;border-bottom:1px solid #dce7ed}.cert-info{padding:20px}.full-demo-link{max-width:125px;white-space:normal;text-align:center}}
