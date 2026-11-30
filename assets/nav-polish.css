@@ -1,0 +1,36 @@
+/* Navigation polish: one clear homepage, no duplicate certificate section */
+html{scroll-padding-top:88px}
+.nav-links{gap:22px;align-items:center}
+.nav-links a{white-space:nowrap;font-size:12px;font-weight:700}
+.nav-links a:focus-visible,.nav-links a:hover{color:#2879aa}
+.site-header{z-index:25}
+.credential-feature{scroll-margin-top:82px}
+#experience,#work,#about,#contact{scroll-margin-top:82px}
+.cert-feature-card{transition:border-color .2s}
+.cert-feature-card:hover{border-color:#a7c5d8}
+.cert-view{border-radius:4px}
+.detail-links .detail-demo-button{padding:11px 16px;border:0;background:#173e57;color:#fff;font-size:12px;font-weight:800}
+.detail-links .detail-demo-button.secondary{border:1px solid #cadde8;background:#f7fbfd;color:#245b7a}
+.detail-links .detail-demo-button:hover{filter:brightness(1.12)}
+.demo-dialog .demo-top{background:#f9fcfe}
+.demo-dialog .demo-top button{min-width:92px;white-space:nowrap}
+.certificate-dialog{border-radius:4px}
+.certificate-dialog img{max-height:70vh}
+.certificate-dialog footer{background:#fff;border-top:1px solid #dae6eb}
+.certificate-dialog footer a{color:#275d7b}
+@media(max-width:720px){
+.nav{min-height:67px;gap:8px}
+.nav-links{gap:12px;overflow-x:auto;scrollbar-width:none}
+.nav-links::-webkit-scrollbar{display:none}
+.nav-links a{font-size:11px}
+.nav-links a:nth-child(3){display:inline!important}
+.brand{gap:5px}
+.brand strong{font-size:26px}
+}
+@media(max-width:420px){
+.nav-links{gap:8px}
+.nav-links a{font-size:10px}
+.brand strong{font-size:24px}
+.languages{gap:3px;padding:2px}
+.languages button{padding:4px 3px;font-size:11px}
+}
