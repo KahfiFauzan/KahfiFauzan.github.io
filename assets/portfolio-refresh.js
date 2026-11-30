@@ -10,7 +10,7 @@
   card.innerHTML = `
     <div class="lembara-visual" aria-label="LembaraSmart library management project">
       <div class="lembara-visual-header"><span>LS / LembaraSmart</span><span class="lembara-visual-dot">● In development</span></div>
-      <div class="lembara-book-stack" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      <img class="lembara-official-logo" src="assets/lembarasmart-logo.svg" alt="LembaraSmart logo">
       <div class="lembara-visual-footer"><span>LIBRARY MANAGEMENT SYSTEM</span><span>WEB + MOBILE</span></div>
     </div>
     <div class="project-body">
