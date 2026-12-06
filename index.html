@@ -254,6 +254,8 @@ h1,h2,h3{letter-spacing:-.035em}
 .work-card,.work-card.featured-card{display:block;padding:22px 0}.work-cover,.featured-card .work-cover{height:205px;margin-bottom:12px}.cert-feature-card{grid-template-columns:100px minmax(0,1fr)}.cert-photo{height:120px}.cert-photo img{max-height:104px}
 }
 
+
+.card-buttons a{display:inline-block;font-size:13px;font-weight:600;color:#275b7a;border-bottom:1px solid #a5c5d5;padding:8px 0}.card-buttons a.demo-button{background:#234b69;color:#fff;padding:7px 12px;border:1px solid #234b69;border-radius:3px}.card-buttons a:hover{text-decoration:underline}.work-cover:focus-visible,.card-buttons a:focus-visible{outline:3px solid #7ba5c5;outline-offset:3px}
 </style></head><body>
 <header class="site-header"><div class="shell nav"><a class="brand" href="#home"><strong>KF<span>.</span></strong><small>Kahfi Fauzan Habibi</small></a><nav class="nav-links"><a href="#credentials" data-t="navCredentials">Credentials</a><a href="#experience" data-t="navExperience">Experience</a><a href="#work" data-t="navWork">Projects</a><a href="#contact" data-t="navContact">Contact</a></nav><div class="languages" role="group" aria-label="Language"><button data-lang="en" aria-pressed="true">EN</button><span>/</span><button data-lang="id" aria-pressed="false">ID</button></div></div></header>
 <main class="studio-layout"><aside class="studio-sidebar"><section id="home" class="hero shell"><div><h1>Kahfi Fauzan Habibi</h1><p class="hero-role" data-t="heroRole">Information Systems Graduate · Software Developer</p><div class="rule"></div><p class="hero-lead" data-t="heroLead">I work on web apps, mobile projects, and API integrations.</p><p class="muted" data-t="heroSub">Information Systems graduate from Telkom University (2026). I build projects with Laravel, JavaScript, Flutter, and Python.</p><div class="hero-actions"><a class="filled" href="#work"><span data-t="explore">Explore selected work</span> ↗</a><a class="underlined" href="assets/media/Kahfi-Fauzan-Habibi-CV.pdf?v=20261130" download><span data-t="download">Download CV</span> ↓</a></div></div><aside class="hero-portrait"><img src="assets/media/preview-01.jpg" alt="Kahfi Fauzan Habibi"><div class="portrait-caption"><span>FIG. 01 / KFH</span><span data-t="location">BASED IN INDONESIA</span></div></aside></section>
@@ -395,15 +397,17 @@ $('#projectCount').textContent=chosen.length+' '+tr('of')+' '+projects.length;
 $('#projects').innerHTML=chosen.map(p=>{
 const v=p[language],isFeature=p.id==='lembarasmart',isProgress=!!p.status,when=period(p);
 const title=esc(v.title);
+const demoHref=p.id==='lembarasmart'?'lembarasmart-demo.html':p.id==='siakang'?'siakang.html#demo':'explorer.html?project='+encodeURIComponent(p.preview)+'&view=demo';
+const caseHref=p.id==='siakang'?'siakang.html':'case-study.html#'+language+'-'+p.id;
 const visual=isFeature
 ?'<img src="assets/lembarasmart-icon.svg?v=7" alt="LembaraSmart icon" loading="lazy"><div class="card-visual-name"><img src="assets/lembarasmart-icon.svg?v=7" alt="">Lembara<span style="color:#377da5">Smart</span></div>'
 :'<img src="'+esc(p.image)+'" alt="'+title+'" loading="lazy">';
 return '<article class="work-card '+(isFeature?'featured-card':'')+'" id="'+esc(isFeature?'lembarasmart-project':p.id)+'">'+
-'<button type="button" class="work-cover" data-demo="'+esc(p.id)+'" aria-label="'+esc((language==='id'?'Coba demo ':'Try demo ')+v.title)+'">'+visual+'<span class="cover-mark">'+(isProgress?esc(tr('active')):esc(when))+'</span><span class="cover-arrow" aria-hidden="true">↗</span></button>'+
+'<a class="work-cover" href="'+esc(demoHref)+'" aria-label="'+esc((language==='id'?'Coba demo ':'Try demo ')+v.title)+'">'+visual+'<span class="cover-mark">'+(isProgress?esc(tr('active')):esc(when))+'</span><span class="cover-arrow" aria-hidden="true">↗</span></a>'+
 '<div class="work-copy"><div class="work-meta"><span>'+esc(when)+'</span><span>'+(isProgress?'<span class="status">'+esc(tr('progress'))+'</span>':esc(p.category.toUpperCase()))+'</span></div>'+
 '<h3>'+title+'</h3><p><strong>'+esc(v.subtitle)+'</strong><br>'+esc(v.desc)+'</p>'+
 '<div class="work-tags">'+p.tags.map(tag=>'<span>'+esc(tag)+'</span>').join('')+'</div>'+
-'<div class="card-buttons"><button class="demo-button" type="button" data-demo="'+esc(p.id)+'">'+(language==='id'?'Coba Demo':'Try Demo')+' ↗</button><button type="button" data-project="'+esc(p.id)+'">'+esc(tr('readMore'))+' →</button></div>'+
+'<div class="card-buttons"><a class="demo-button" href="'+esc(demoHref)+'">'+(language==='id'?'Coba Demo':'Try Demo')+' ↗</a><a href="'+esc(caseHref)+'">'+esc(tr('readMore'))+' →</a></div>'+
 '</div></article>';
 }).join('');
 }

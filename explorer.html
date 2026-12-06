@@ -27,11 +27,29 @@
   var value = params.get('project');
   if (value !== null) {
     var index = Number(value);
-    window.addEventListener('load', function () {
-      if (Number.isInteger(index) && index >= 0 && index < projects.length) {
-        openProject(index, params.get('view') === 'demo' ? 'demo' : 'gallery');
+    var back = document.createElement('a');
+    back.href = './index.html#work';
+    back.className = 'btn';
+    back.textContent = '← Back to portfolio';
+    var modalTop = document.querySelector('.modal-top');
+    if (modalTop && !embedded) modalTop.appendChild(back);
+    var routeStyle = document.createElement('style');
+    routeStyle.textContent = 'html.project-route .top,html.project-route .hero,html.project-route main,html.project-route .foot{display:none!important}html.project-route .modal[open]{display:flex;position:relative;inset:auto;flex-direction:column;width:min(1200px,100%);max-width:none;height:auto;min-height:100vh;max-height:none;margin:0 auto;border:0;border-radius:0;box-shadow:none}html.project-route .modal-content{flex:1;overflow:visible}html.project-route #closeModal{display:none}';
+    document.head.appendChild(routeStyle);
+    if (!embedded) document.documentElement.classList.add('project-route');
+    var modalEl = document.getElementById('modal');
+    try {
+      if (typeof projects === 'undefined' || typeof openProject !== 'function' || !Number.isInteger(index) || index < 0 || index >= projects.length) throw new Error('Invalid project');
+      if (!embedded) modalEl.setAttribute('open','');
+      openProject(index, params.get('view') === 'demo' ? 'demo' : params.get('view') === 'case' ? 'case' : 'gallery');
+    } catch (error) {
+      console.error('Project preview failed', error);
+      if (modalEl) {
+        modalEl.setAttribute('open','');
+        var content = document.getElementById('modalContent');
+        if (content) content.innerHTML = '<p>Unable to load the preview. <a href="">Reload preview</a> or <a href="index.html#work">return to the portfolio</a>.</p>';
       }
-    });
+    }
   }
 })();
 </script></body></html>
