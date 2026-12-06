@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#112e43"><meta name="color-scheme" content="light"><meta name="portfolio-layout-version" content="full-width-v4"><meta name="description" content="Kahfi Fauzan Habibi — Information Systems, Software Development, Enterprise Architecture and selected projects."><title>Kahfi Fauzan Habibi — Portfolio</title><style id="portfolio-2026-critical">
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#112e43"><meta name="color-scheme" content="light"><meta name="portfolio-layout-version" content="compact-portfolio-v5"><meta name="description" content="Kahfi Fauzan Habibi — Information Systems, Software Development, Enterprise Architecture and selected projects."><title>Kahfi Fauzan Habibi — Portfolio</title><style id="portfolio-2026-critical">
 :root{--ink:#203c50;--muted:#667d8b;--paper:#f7f9fa;--dark:#112d43;--blue:#447c9d;--line:#dce5e9;--font:'DM Sans',Arial,sans-serif;--display:Manrope,Arial,sans-serif}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;color:var(--ink);background:var(--paper);font:14px/1.65 var(--font)}button,input{font:inherit}button{cursor:pointer}a{color:inherit;text-decoration:none}a:hover{color:#487e9f}img{max-width:100%}h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--display);line-height:1.2;letter-spacing:-.045em}a:focus-visible,button:focus-visible{outline:3px solid #8ec1df;outline-offset:3px}
 .site-header{position:sticky;z-index:20;top:0;background:#fff;border-bottom:1px solid var(--line)}.site-header .shell{max-width:none}.nav{display:flex;align-items:center;justify-content:space-between;gap:28px;min-height:73px;padding:0 34px}.brand{display:flex;align-items:center;gap:12px;flex:none}.brand strong{font:800 31px/.95 var(--display);letter-spacing:-.09em;color:var(--dark)}.brand strong span{color:var(--blue)}.brand small{font:700 9px/1.5 var(--display);letter-spacing:.09em;color:#7992a0}.nav-links{display:flex;align-items:center;gap:28px}.nav-links a{font:700 12px var(--font);color:#34576c;white-space:nowrap}.nav-links a:hover{color:#2c86b7}.languages{display:flex;gap:5px;align-items:center;background:#f1f6f8;border:1px solid #d9e5eb;padding:5px 8px;border-radius:4px}.languages button{border:0;background:none;font-size:11px;font-weight:800;padding:4px;color:#a0b0ba}.languages button[aria-pressed=true]{color:#15384d}.languages span{color:#a3b7c1}
@@ -190,9 +190,73 @@ body{font-size:16px;line-height:1.67;background:#f7f9fb}
 .footer{font-size:10px}
 }
 
+
+/* Portfolio layout: compact profile, readable project list, neutral surfaces. */
+:root{--paper:#fff;--ink:#19344a;--muted:#526575;--line:#dce3e9;--dark:#18344d;--font:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;--display:var(--font)}
+body{background:#fff;color:var(--ink);font-size:15px;line-height:1.65}
+h1,h2,h3{letter-spacing:-.035em}
+.nav,.studio-main .shell,.footer{max-width:1100px}
+.nav{min-height:68px;gap:20px}
+.brand strong{font-size:26px;letter-spacing:-.055em}.brand small{display:none}
+.nav-links{gap:25px}.nav-links a{font-size:14px;font-weight:550}
+.languages{background:transparent;border:0;padding:3px 0;border-radius:0}.languages button{font-weight:600}
+.studio-sidebar{background:#fff;color:var(--ink);border-bottom:1px solid var(--line)}
+.studio-sidebar .hero{max-width:1100px;min-height:0;grid-template-columns:minmax(0,1fr) minmax(180px,270px);gap:clamp(32px,7vw,100px);padding:58px clamp(20px,3vw,35px) 54px;color:var(--ink)}
+.studio-sidebar .hero h1{font-size:clamp(38px,5vw,60px);line-height:1.12;letter-spacing:-.045em;margin:0 0 12px;color:var(--ink)}
+.studio-sidebar .hero h1 em{color:inherit}
+.hero-role{font-size:15px;line-height:1.5;color:#355d79;margin-bottom:22px;font-weight:600}
+.hero .rule{display:none}
+.hero-lead{font:500 18px/1.5 var(--font);color:var(--ink);letter-spacing:0;margin-bottom:8px}
+.studio-sidebar .muted{font-size:15px;color:var(--muted);line-height:1.7}
+.hero-portrait{max-width:240px}.hero-portrait img{height:auto;aspect-ratio:4/4.5;object-position:center 20%;border:0;border-radius:3px;filter:none}
+.portrait-caption{display:none}
+.hero-actions{margin-top:24px;gap:20px}
+.filled{background:#234b69;border:1px solid #234b69;color:#fff;padding:10px 16px;border-radius:3px;font-weight:600}
+.filled:hover{background:#16364e;color:#fff}
+.underlined{color:#285675;font-weight:600;font-size:14px}
+.studio-main{background:#fff}.stats{background:#fff}
+.stat-grid>div,.stat-grid>div:first-child{padding:18px 16px;gap:2px;border:0}
+.stat-grid>div:first-child{padding-left:0}.stat-grid strong{font-size:23px;font-weight:650;letter-spacing:-.025em}.stat-grid span{font-size:12px;color:var(--muted)}
+.section,.credential-feature .section{padding-block:48px}
+.section-heading{grid-template-columns:1fr;gap:8px;margin-bottom:24px}
+.section-heading .eyebrow,.about .eyebrow,.contact .eyebrow{display:none}
+.section-heading h2,.about h2{font-size:30px;line-height:1.25;letter-spacing:-.035em;margin:0}
+.section-heading>p{font-size:14px;max-width:690px;color:var(--muted)}
+.credential-feature{background:white;border-bottom:1px solid var(--line)}
+.cert-feature-grid{gap:28px}
+.cert-feature-card{border:0;border-top:1px solid var(--line);min-height:0;grid-template-columns:38% minmax(0,1fr);gap:16px;padding-top:16px;background:transparent}
+.cert-photo{min-height:0;height:170px;border:0;background:#f1f4f6;padding:8px;border-radius:3px}.cert-photo img{max-height:154px}
+.cert-info{padding:0;min-height:0}.cert-topline{font-size:11px;margin-bottom:8px;letter-spacing:0;color:var(--muted)}
+.cert-info h3{font-size:18px;margin-bottom:8px;letter-spacing:-.02em}.cert-info .cert-issuer,.cert-info p{font-size:13px;margin-bottom:8px;color:var(--muted)}.cert-view{font-weight:600;font-size:13px;margin-top:5px}
+#experience{border-bottom:1px solid var(--line)}.timeline article{grid-template-columns:150px minmax(0,1fr);gap:24px;padding:24px 0}
+.timeline img{width:150px;height:120px;border-radius:3px}.timeline small{font-size:11px;font-weight:550;letter-spacing:0}.timeline h3{font-size:20px;margin:6px 0}.timeline strong{font-size:14px}.timeline p,.experience-points{font-size:14px}.experience-points li{padding-bottom:2px}
+#work{background:white}.filters{margin-bottom:12px;padding:9px 0;gap:8px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.filters button{font-size:13px;padding:7px 10px;font-weight:550;border-radius:3px}.filters button.active{background:#e9eff4;color:#234b69}
+.work-card,.work-card.featured-card{grid-template-columns:minmax(200px,35%) minmax(0,1fr);gap:26px;margin:0;padding:25px 0;background:none;border:0;border-bottom:1px solid var(--line)}
+.work-card:first-child{padding-top:16px}.work-cover,.featured-card .work-cover{height:220px;border:1px solid var(--line);background:#f3f5f7;border-radius:3px}.work-cover img{padding:7px}
+.cover-arrow{display:none}.work-card h3,.featured-card h3{font-size:23px;margin:8px 0;letter-spacing:-.025em}.work-card p{font-size:14px;line-height:1.65;margin-bottom:10px}
+.work-meta{font-size:11px;font-weight:550;letter-spacing:0;color:var(--muted)}.work-tags{gap:7px}.work-tags span{border:0;font-size:12px;margin-right:5px;padding:0;color:#526575}
+.status{background:none;border:0;color:#37664b;font-size:11px;padding:0}
+.card-buttons{padding-top:12px;gap:17px}.card-buttons button{font-size:13px;font-weight:600}.card-buttons .demo-button{padding:7px 12px;border-radius:3px;background:#234b69;border-color:#234b69}
+.about{background:#fff;border-top:1px solid var(--line);padding:48px 0}.about-grid{grid-template-columns:1fr 2fr;gap:25px}.about p:not(.eyebrow){font-size:15px;color:var(--muted)}.about-lead{font-weight:600}.skills{gap:10px 16px;margin:18px 0}.skills span{font-size:13px;border:0;padding:0}
+.contact{background:#18344d;padding:42px 0}.contact h2{font-size:30px;line-height:1.2;margin:0 0 12px;letter-spacing:-.025em}.contact p{font-size:14px}.contact .email{font-size:17px}.footer{padding-block:18px;font-size:11px}
+@media(max-width:760px){
+.nav{min-height:62px;gap:10px}.nav-links{gap:10px}.nav-links a{font-size:11px}
+.studio-sidebar .hero{grid-template-columns:minmax(0,1fr) 125px;gap:18px;padding:32px 20px}.studio-sidebar .hero h1{font-size:clamp(31px,6vw,44px)}.hero-portrait img{height:auto;aspect-ratio:4/5}.hero-role{font-size:13px;margin-bottom:14px}.hero-lead{font-size:16px}.studio-sidebar .muted{font-size:14px}
+.section,.credential-feature .section{padding-block:34px}.section-heading h2,.about h2{font-size:26px}
+.cert-feature-grid{grid-template-columns:1fr;gap:20px}.cert-feature-card{display:grid;grid-template-columns:125px minmax(0,1fr);gap:14px}.cert-photo{height:140px;min-height:0}.cert-photo img{max-height:124px}
+.timeline article{grid-template-columns:90px minmax(0,1fr);gap:14px}.timeline img{width:90px;height:90px}.timeline h3{font-size:18px}
+.work-card,.work-card.featured-card{grid-template-columns:35% minmax(0,1fr);gap:17px}.work-cover,.featured-card .work-cover{height:170px}.work-card h3,.featured-card h3{font-size:20px}.about-grid,.contact-grid{grid-template-columns:1fr;gap:18px}
+}
+@media(max-width:480px){
+.nav{flex-wrap:wrap;padding:10px 16px;gap:8px;justify-content:space-between}.nav-links{order:3;width:100%;justify-content:space-between;gap:8px}.nav-links a{font-size:12px}
+.studio-sidebar .hero{grid-template-columns:minmax(0,1fr) 96px;gap:12px;padding:28px 18px}.studio-sidebar .hero>div:first-child{order:0}.hero-portrait{order:1;align-self:start;margin-top:4px}.studio-sidebar .hero h1{font-size:clamp(29px,7.5vw,36px)}.hero-actions{gap:12px}.hero-actions a{font-size:12px}.stat-grid>div,.stat-grid>div:first-child{padding:12px 8px}.stat-grid strong{font-size:21px}
+.work-card,.work-card.featured-card{display:block;padding:22px 0}.work-cover,.featured-card .work-cover{height:205px;margin-bottom:12px}.cert-feature-card{grid-template-columns:100px minmax(0,1fr)}.cert-photo{height:120px}.cert-photo img{max-height:104px}
+}
+
 </style></head><body>
-<header class="site-header"><div class="shell nav"><a class="brand" href="#home"><strong>KF<span>.</span></strong><small>KAHFI FAUZAN HABIBI<br>PORTFOLIO / 2026</small></a><nav class="nav-links"><a href="#credentials" data-t="navCredentials">Credentials</a><a href="#experience" data-t="navExperience">Experience</a><a href="#work" data-t="navWork">Projects</a><a href="#contact" data-t="navContact">Contact</a></nav><div class="languages" role="group" aria-label="Language"><button data-lang="en" aria-pressed="true">EN</button><span>/</span><button data-lang="id" aria-pressed="false">ID</button></div></div></header>
-<main class="studio-layout"><aside class="studio-sidebar"><section id="home" class="hero shell"><div><h1>Kahfi Fauzan<br><em>Habibi.</em></h1><p class="hero-role" data-t="heroRole">Information Systems Graduate · Software Developer</p><div class="rule"></div><p class="hero-lead" data-t="heroLead">I work on web apps, mobile projects, and API integrations.</p><p class="muted" data-t="heroSub">Information Systems graduate from Telkom University (2026). I build projects with Laravel, JavaScript, Flutter, and Python.</p><div class="hero-actions"><a class="filled" href="#work"><span data-t="explore">Explore selected work</span> ↗</a><a class="underlined" href="assets/media/Kahfi-Fauzan-Habibi-CV.pdf?v=20261130" download><span data-t="download">Download CV</span> ↓</a></div></div><aside class="hero-portrait"><img src="assets/media/preview-01.jpg" alt="Kahfi Fauzan Habibi"><div class="portrait-caption"><span>FIG. 01 / KFH</span><span data-t="location">BASED IN INDONESIA</span></div></aside></section>
+<header class="site-header"><div class="shell nav"><a class="brand" href="#home"><strong>KF<span>.</span></strong><small>Kahfi Fauzan Habibi</small></a><nav class="nav-links"><a href="#credentials" data-t="navCredentials">Credentials</a><a href="#experience" data-t="navExperience">Experience</a><a href="#work" data-t="navWork">Projects</a><a href="#contact" data-t="navContact">Contact</a></nav><div class="languages" role="group" aria-label="Language"><button data-lang="en" aria-pressed="true">EN</button><span>/</span><button data-lang="id" aria-pressed="false">ID</button></div></div></header>
+<main class="studio-layout"><aside class="studio-sidebar"><section id="home" class="hero shell"><div><h1>Kahfi Fauzan Habibi</h1><p class="hero-role" data-t="heroRole">Information Systems Graduate · Software Developer</p><div class="rule"></div><p class="hero-lead" data-t="heroLead">I work on web apps, mobile projects, and API integrations.</p><p class="muted" data-t="heroSub">Information Systems graduate from Telkom University (2026). I build projects with Laravel, JavaScript, Flutter, and Python.</p><div class="hero-actions"><a class="filled" href="#work"><span data-t="explore">Explore selected work</span> ↗</a><a class="underlined" href="assets/media/Kahfi-Fauzan-Habibi-CV.pdf?v=20261130" download><span data-t="download">Download CV</span> ↓</a></div></div><aside class="hero-portrait"><img src="assets/media/preview-01.jpg" alt="Kahfi Fauzan Habibi"><div class="portrait-caption"><span>FIG. 01 / KFH</span><span data-t="location">BASED IN INDONESIA</span></div></aside></section>
 </aside><div class="studio-main"><div class="stats"><div class="shell stat-grid"><div><strong>3.61 <small>/4.00</small></strong><span data-t="gpa">Academic GPA</span></div><div><strong>2026</strong><span data-t="graduate">Telkom University Graduate</span></div><div><strong>BNSP</strong><span data-t="certified">Enterprise Architecture Certified</span></div><div><strong id="total">10</strong><span data-t="featured">Featured projects</span></div></div></div>
 <section id="credentials" class="credential-feature">
 <div class="shell section">
