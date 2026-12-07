@@ -28,7 +28,7 @@ A personal portfolio connecting business analysis, enterprise architecture, soft
 | TicketMaster — Project IAE | 2025 academic project; Route API tested 28 Nov 2026 | Flask, REST API, GraphQL query/mutation, SQLite | [Repository](https://github.com/KahfiFauzan/Project-IAE) |
 | Rexxaz Assistant v13 | 2026 (AI project) | JavaScript, Cloudflare Workers/KV, multi-provider AI and API integration | [Case study](https://kahfifauzan.github.io/#work) |
 | Bot KML | Jul–Aug 2025 (internship prototype) | Node.js Telegram bot, telecom asset locations, cable-distance estimates, KML and CSV RAB | [Source](https://github.com/KahfiFauzan/BotKML) |
-| DALANG — Daur Ulang Marketplace | 2025–2026 (team project) | Laravel, MySQL, recycled-product catalog and customer ordering, simulated QR checkout | [Repository](https://github.com/KahfiFauzan/DALANG_TIM_343_SI4610) |
+| DALANG — Daur Ulang Marketplace | 2025–2026 (major course project) | Laravel, MySQL, recycled-product catalog and customer ordering, simulated QR checkout | [Repository](https://github.com/KahfiFauzan/DALANG_TIM_343_SI4610) |
 
 **KP Telkom repository history:** Fallout & Pelurusan development started in **June 2025**, during the June–August 2025 Infranexia internship. The earlier GitHub repository was deleted and the current `KP-Telkom2025` repository was re-uploaded on **27 November 2026**. The GitHub-created date reflects this later repository, not the start of the work.
 
@@ -74,8 +74,12 @@ The portfolio's GraphQL preview uses **synthetic browser-only data** to illustra
 
 ## December 2026 update
 
-The homepage uses a restrained responsive layout, subtle navigation blur, direct links to bilingual case studies and independent interactive previews. Mini ERP's private source and production data are not published. Its public preview is a separate fictional browser simulation. LembaraSmart's public source and concept demo are linked; production deployment has not been verified. MoneyFlow APK v0.2.0 is an actual release, distinct from work in progress. [Updated CV](assets/media/Kahfi-Fauzan-Habibi-CV.pdf).
+The homepage uses a restrained responsive layout, subtle navigation blur, direct links to bilingual case studies and independent interactive previews. Mini ERP's private source and production data are not published. Its public preview is a separate fictional browser simulation. LembaraSmart's public source and concept demo are linked; production deployment has not been verified. MoneyFlow APK v0.3.0-preview.27 is a published preview build, not a stable production release. [Updated CV](assets/media/Kahfi-Fauzan-Habibi-CV.pdf).
 
 ## Design refinement
 
 The static site uses an editorial portfolio layout influenced by Awwwards examples and shadcn/ui semantic theme tokens. Native HTML controls, keyboard focus styling, responsive CSS, and a persisted light/dark theme keep GitHub Pages deployment simple. This is an adaptation of shadcn/ui's design principles, not a React/Tailwind installation. Project and case study URLs are preserved. The CV is formatted as a single-page ATS-oriented resume.
+
+## CV alignment
+
+The downloadable PDF is the user-supplied CV, preserved under `assets/media/Kahfi-Fauzan-Habibi-CV.pdf`. Internship work is described as design prototypes, not implemented systems. DALANG and TicketMaster are major course projects, and Village Letter Monitoring is a capstone. [MoneyFlow preview release](https://github.com/KahfiFauzan/MoneyFlow/releases/tag/v0.3.0-preview.27).
