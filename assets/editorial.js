@@ -67,8 +67,8 @@ const projects=[
 en:{title:'LembaraSmart',subtitle:'A library borrowing system for web and mobile.',desc:'A connected library management project for book discovery, member records, borrowing, and returns. Planned barcode/QR workflows and real-time synchronization are part of the product direction.',context:'Library services need a clear catalog, accurate book availability, and an easy way to track who borrowed an item and when it is due.',contribution:'Designing the web and Flutter experiences, defining book and member workflows, and planning borrowing, returns, barcode scanning, and shared data integration.',outcome:'Currently in development. The catalog, lending flow, return flow, barcode functionality, and real-time integration must not be interpreted as production-ready.'},
 id:{title:'LembaraSmart',subtitle:'Sistem peminjaman buku untuk website dan aplikasi mobile.',desc:'Proyek pengelolaan perpustakaan yang menghubungkan katalog buku, data anggota, peminjaman, dan pengembalian. Alur barcode/QR serta sinkronisasi real-time termasuk dalam rencana pengembangan.',context:'Perpustakaan membutuhkan katalog yang jelas, informasi ketersediaan buku yang akurat, serta pencatatan siapa yang meminjam dan kapan buku harus dikembalikan.',contribution:'Merancang pengalaman website dan Flutter, menyusun alur data buku dan anggota, serta merencanakan proses peminjaman, pengembalian, pemindaian barcode, dan integrasi data.',outcome:'Masih dalam pengembangan. Fitur katalog, peminjaman, pengembalian, barcode, dan integrasi real-time belum dinyatakan siap untuk produksi.'}},
 {id:'siakang',category:'architecture',year:'2026 / THESIS',image:'assets/media/preview-02.jpg',tags:['TOGAF ADM 10','BPMN','Enterprise Architecture'],preview:0,
-en:{title:'SIAKANG',subtitle:'2026 undergraduate thesis on flood preparedness in Bojongsoang Village.',desc:'A Telkom University undergraduate thesis proposing an enterprise architecture blueprint for Bojongsoang Village flood preparedness using TOGAF ADM 10. Includes an interactive browser-only simulation.',context:'Village flood preparedness depends on aligned business processes, shared data, early warnings, and coordination between stakeholders.',contribution:'Developed target business processes, conceptual data design, application architecture, and technology architecture diagrams.',outcome:'A thesis blueprint and proposed functional modules. This is an architecture design, not a deployed application.'},
-id:{title:'SIAKANG',subtitle:'Skripsi 2026 tentang kesiapsiagaan banjir di Desa Bojongsoang.',desc:'Skripsi Telkom University yang menyusun blueprint arsitektur enterprise untuk kesiapsiagaan banjir di Desa Bojongsoang menggunakan TOGAF ADM 10. Dilengkapi simulasi interaktif berbasis browser.',context:'Kesiapsiagaan banjir desa membutuhkan proses bisnis, data, peringatan dini, dan koordinasi pihak terkait yang terintegrasi.',contribution:'Menyusun proses bisnis target, desain data konseptual, arsitektur aplikasi, dan diagram arsitektur teknologi.',outcome:'Blueprint skripsi dan usulan modul fungsional. Proyek ini merupakan rancangan arsitektur, bukan aplikasi yang sudah di-deploy.'}},
+en:{title:'SIAKANG',subtitle:'2026 undergraduate thesis on flood preparedness in Bojongsoang Village.',desc:'A Telkom University undergraduate thesis proposing an enterprise architecture blueprint for Bojongsoang Village flood preparedness using TOGAF ADM 10. Includes the original thesis diagrams.',context:'Village flood preparedness depends on aligned business processes, shared data, early warnings, and coordination between stakeholders.',contribution:'Developed target business processes, conceptual data design, application architecture, and technology architecture diagrams.',outcome:'A thesis blueprint and proposed functional modules. This is an architecture design, not a deployed application.'},
+id:{title:'SIAKANG',subtitle:'Skripsi 2026 tentang kesiapsiagaan banjir di Desa Bojongsoang.',desc:'Skripsi Telkom University yang menyusun blueprint arsitektur enterprise untuk kesiapsiagaan banjir di Desa Bojongsoang menggunakan TOGAF ADM 10. Dilengkapi diagram asli hasil skripsi.',context:'Kesiapsiagaan banjir desa membutuhkan proses bisnis, data, peringatan dini, dan koordinasi pihak terkait yang terintegrasi.',contribution:'Menyusun proses bisnis target, desain data konseptual, arsitektur aplikasi, dan diagram arsitektur teknologi.',outcome:'Blueprint skripsi dan usulan modul fungsional. Proyek ini merupakan rancangan arsitektur, bukan aplikasi yang sudah di-deploy.'}},
 {id:'telkom',category:'web',year:'JUN — AUG 2025 / INTERNSHIP',image:'assets/media/preview-12.png',tags:['Laravel','Livewire','MySQL','Telegram Bot'],repo:'KP-Telkom2025',preview:1,
 en:{title:'Fallout & Pelurusan',subtitle:'Telecom reporting and Telegram bot integration.',desc:'Reporting dashboards for incident and rectification workflows, connected conceptually with Telegram-based field reporting.',context:'Operational teams need structured reporting, searchable records, and clear incident status updates.',contribution:'Worked on Laravel modules, debugging, and Telegram Bot API integration during an internship.',outcome:'Reporting workflows and source-based portfolio previews. The preview uses synthetic data, not internal production records.'},
 id:{title:'Fallout & Pelurusan',subtitle:'Pelaporan telekomunikasi dan integrasi bot Telegram.',desc:'Dashboard pelaporan gangguan dan pelurusan yang mendukung alur laporan lapangan melalui Telegram.',context:'Tim operasional membutuhkan laporan terstruktur, pencarian data, dan pembaruan status gangguan yang jelas.',contribution:'Mengembangkan modul Laravel, memperbaiki bug, dan membantu integrasi Telegram Bot API saat magang.',outcome:'Alur pelaporan dan preview berdasarkan kode sumber. Preview menggunakan data contoh, bukan data operasional internal.'}},
@@ -118,11 +118,11 @@ const visual=isFeature
 ?'<img src="assets/lembarasmart-icon.svg?v=7" alt="LembaraSmart icon" loading="lazy"><div class="card-visual-name"><img src="assets/lembarasmart-icon.svg?v=7" alt="">Lembara<span style="color:#377da5">Smart</span></div>'
 :'<img src="'+esc(p.image)+'" alt="'+title+'" loading="lazy">';
 return '<article class="work-card '+(isFeature?'featured-card':'')+'" id="'+esc(isFeature?'lembarasmart-project':p.id)+'">'+
-'<button type="button" class="work-cover" data-demo="'+esc(p.id)+'" aria-label="'+esc((language==='id'?'Coba demo ':'Try demo ')+v.title)+'">'+visual+'<span class="cover-mark">'+(isProgress?esc(tr('active')):esc(when))+'</span><span class="cover-arrow" aria-hidden="true">↗</span></button>'+
+'<button type="button" class="work-cover" data-demo="'+esc(p.id)+'" aria-label="'+esc((p.id==='siakang'?(language==='id'?'Lihat diagram ':'View diagrams '):(language==='id'?'Coba demo ':'Try demo '))+v.title)+'">'+visual+'<span class="cover-mark">'+(isProgress?esc(tr('active')):esc(when))+'</span><span class="cover-arrow" aria-hidden="true">↗</span></button>'+
 '<div class="work-copy"><div class="work-meta"><span>'+esc(when)+'</span><span>'+(isProgress?'<span class="status">'+esc(tr('progress'))+'</span>':esc(p.category.toUpperCase()))+'</span></div>'+
 '<h3>'+title+'</h3><p><strong>'+esc(v.subtitle)+'</strong><br>'+esc(v.desc)+'</p>'+
 '<div class="work-tags">'+p.tags.map(tag=>'<span>'+esc(tag)+'</span>').join('')+'</div>'+
-'<div class="card-buttons"><button class="demo-button" type="button" data-demo="'+esc(p.id)+'">'+(language==='id'?'Coba Demo':'Try Demo')+' ↗</button><button type="button" data-project="'+esc(p.id)+'">'+esc(tr('readMore'))+' →</button></div>'+
+'<div class="card-buttons"><button class="demo-button" type="button" data-demo="'+esc(p.id)+'">'+(p.id==='siakang'?(language==='id'?'Diagram skripsi':'Thesis diagrams'):(language==='id'?'Coba Demo':'Try Demo'))+' ↗</button><button type="button" data-project="'+esc(p.id)+'">'+esc(tr('readMore'))+' →</button></div>'+
 '</div></article>';
 }).join('');
 }
@@ -133,7 +133,7 @@ $('#detailBody').innerHTML='<div class="detail-body"><div class="work-meta"><spa
 '<h3>'+esc(tr('contribution'))+'</h3><p>'+esc(v.contribution)+'</p>'+
 '<h3>'+esc(tr('outcome'))+'</h3><p>'+esc(v.outcome)+'</p>'+
 '<h3>'+esc(tr('tools'))+'</h3><div class="work-tags">'+p.tags.map(t=>'<span>'+esc(t)+'</span>').join('')+'</div>'+
-'<div class="detail-links"><button class="detail-demo-button" type="button" data-demo="'+esc(p.id)+'">'+esc(tr('demo'))+' ↗</button>'+(p.id==='siakang'?'<button class="detail-demo-button secondary" type="button" data-study="siakang">'+(language==='id'?'Lihat studi kasus lengkap':'View full thesis case study')+' →</button>':'')+
+'<div class="detail-links"><button class="detail-demo-button" type="button" data-demo="'+esc(p.id)+'">'+esc(p.id==='siakang'?(language==='id'?'Lihat diagram skripsi':'View thesis diagrams'):tr('demo'))+' ↗</button>'+(p.id==='siakang'?'<button class="detail-demo-button secondary" type="button" data-study="siakang">'+(language==='id'?'Lihat studi kasus lengkap':'View full thesis case study')+' →</button>':'')+
 (p.repo?'<a target="_blank" rel="noopener noreferrer" href="https://github.com/KahfiFauzan/'+encodeURIComponent(p.repo)+'">'+esc(tr('source'))+' ↗</a>':'')+'</div></div>';
 }
 const demoDialog=document.getElementById('demoDialog');
@@ -141,16 +141,16 @@ const demoFrame=document.getElementById('demoFrame');
 function openPortfolioDemo(id){
   const p=projects.find(x=>x.id===id);if(!p)return;
   const embedded=p.id==='lembarasmart'?'lembarasmart-demo.html':
-    p.id==='siakang'?'siakang.html?embedded=1#demo':
+    p.id==='siakang'?'siakang.html?embedded=1#diagrams':
     p.preview!==undefined&&p.preview!==null?'explorer.html?embedded=1&project='+encodeURIComponent(p.preview)+'&view=demo':null;
   const direct=p.id==='lembarasmart'?'lembarasmart-demo.html':
-    p.id==='siakang'?'siakang.html#demo':
+    p.id==='siakang'?'siakang.html#diagrams':
     p.preview!==undefined&&p.preview!==null?'explorer.html?project='+encodeURIComponent(p.preview)+'&view=demo':null;
   if(!embedded)return;
-  document.getElementById('demoHeading').textContent=p[language].title+' · '+(language==='id'?'Demo interaktif':'Interactive demo');
-  document.getElementById('demoDescription').textContent=tr('demoLoading');
+  document.getElementById('demoHeading').textContent=p[language].title+' · '+(p.id==='siakang'?(language==='id'?'Diagram skripsi':'Thesis diagrams'):(language==='id'?'Demo interaktif':'Interactive demo'));
+  document.getElementById('demoDescription').textContent=p.id==='siakang'?(language==='id'?'Diagram asli hasil rancangan skripsi.':'Original thesis architecture diagrams.'):tr('demoLoading');
   const full=document.getElementById('fullDemoLink');
-  if(full){full.href=direct;full.textContent=tr('openFullDemo')+' ↗';}
+  if(full){full.href=direct;full.textContent=(p.id==='siakang'?(language==='id'?'Lihat studi kasus lengkap':'Open full case study'):tr('openFullDemo'))+' ↗';}
   if(demoDialog.open)demoDialog.close();
   demoFrame.src=embedded;
   demoDialog.showModal();
@@ -159,7 +159,7 @@ function openCaseStudy(id){
 if(id!=='siakang')return;
 document.getElementById('demoHeading').textContent=language==='id'?'SIAKANG — Studi kasus skripsi':'SIAKANG — Thesis case study';
 document.getElementById('demoDescription').textContent=language==='id'?'Studi kasus dalam tampilan portofolio.':'Read the case study without leaving the portfolio.';
-demoFrame.src='siakang.html?embedded=1';const full=document.getElementById('fullDemoLink');if(full){full.href='siakang.html';full.textContent=tr('openFullDemo')+' ↗';}
+demoFrame.src='siakang.html?embedded=1';const full=document.getElementById('fullDemoLink');if(full){full.href='siakang.html';full.textContent=(language==='id'?'Lihat studi kasus lengkap':'Open full case study')+' ↗';}
 if(document.getElementById('detail').open)document.getElementById('detail').close();
 if(!demoDialog.open)demoDialog.showModal();
 }

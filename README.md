@@ -20,7 +20,7 @@ A personal portfolio connecting business analysis, enterprise architecture, soft
 | --- | --- | --- | --- |
 | Mini ERP | 2026 (local MVP) | React, TypeScript, Express, PostgreSQL; multi-warehouse ERP | [Portfolio simulation](https://kahfifauzan.github.io/mini-erp-demo.html) |
 | LembaraSmart | 2026 (in development) | React, TypeScript, Cloudflare Workers/D1, library circulation | [Repository](https://github.com/KahfiFauzan/Initial-LembaraSmart-source) |
-| SIAKANG | 2026 (thesis) | Enterprise architecture, TOGAF ADM 10, flood preparedness | [Case study](https://kahfifauzan.github.io/#work) |
+| SIAKANG | 2026 (thesis; proposed architecture, not deployed) | Enterprise architecture, TOGAF ADM 10, flood preparedness | [Case study and original thesis diagrams](https://kahfifauzan.github.io/siakang.html#diagrams) |
 | Fallout & Pelurusan | Started Jun 2025 (internship) | Laravel reporting, Telegram Bot API | [Repository](https://github.com/KahfiFauzan/KP-Telkom2025) |
 | Village Letter Monitoring | 2025–2026 (capstone) | Business processes, administrative dashboard | [Repository](https://github.com/KahfiFauzan/monitoringsurat) |
 | ListNote | 2026 (development) | Flutter, Firebase, notes and task management | [Repository](https://github.com/KahfiFauzan/ListNote) |
