@@ -1,81 +1,80 @@
 %PDF-1.4
+%“Œ‹ž ReportLab Generated PDF document (opensource)
 1 0 obj
-<< /Type /Catalog /Pages 2 0 R >>
+<<
+/F1 2 0 R /F2 3 0 R /F3 4 0 R
+>>
 endobj
 2 0 obj
-<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+<<
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+>>
 endobj
 3 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> /Contents 4 0 R >>
+<<
+/BaseFont /Times-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+>>
 endobj
 4 0 obj
-<< /Length 5444 >>
-stream
-0.09 0.22 0.33 rg BT /F2 21 Tf 1 0 0 1 49 749.00 Tm (KAHFI FAUZAN HABIBI) Tj ET
-0.18 0.36 0.49 rg BT /F2 10.4 Tf 1 0 0 1 49 723.00 Tm (Software Developer  |  Web & Mobile Development  |  API Integration) Tj ET
-0.24 0.30 0.34 rg BT /F1 9.5 Tf 1 0 0 1 49 707.00 Tm (Tangerang, Banten, Indonesia  |  +62 851-5522-7359  |  fauzankahfi28@gmail.com) Tj ET
-0.24 0.30 0.34 rg BT /F1 9.5 Tf 1 0 0 1 49 693.00 Tm (github.com/KahfiFauzan  |  kahfifauzan.github.io) Tj ET
-0.11 0.27 0.40 rg BT /F2 9.7 Tf 1 0 0 1 49 673.00 Tm (PROFESSIONAL SUMMARY) Tj ET
-0.78 0.83 0.87 RG 0.7 w 49 658.00 m 563 658.00 l S
-0.17 0.23 0.29 rg BT /F1 9.2 Tf 1 0 0 1 49 648.00 Tm (Information Systems graduate from Telkom University \(GPA 3.61/4.00\) with software development internship) Tj ET
-0.17 0.23 0.29 rg BT /F1 9.2 Tf 1 0 0 1 49 636.40 Tm (experience and BNSP certification in Enterprise Architecture. Experience in Laravel operational tools, API) Tj ET
-0.17 0.23 0.29 rg BT /F1 9.2 Tf 1 0 0 1 49 624.80 Tm (integration, and Flutter applications. Currently developing LembaraSmart, a web and mobile library management) Tj ET
-0.17 0.23 0.29 rg BT /F1 9.2 Tf 1 0 0 1 49 613.20 Tm (project.) Tj ET
-0.11 0.27 0.40 rg BT /F2 9.7 Tf 1 0 0 1 49 598.60 Tm (TECHNICAL SKILLS) Tj ET
-0.78 0.83 0.87 RG 0.7 w 49 583.60 m 563 583.60 l S
-0.17 0.23 0.29 rg BT /F1 9.2 Tf 1 0 0 1 49 573.60 Tm (Languages: JavaScript, Python, PHP, Dart, Java, SQL. Frameworks and Tools: Flutter, Laravel, Livewire,) Tj ET
-0.17 0.23 0.29 rg BT /F1 9.2 Tf 1 0 0 1 49 562.00 Tm (Node.js, Flask, React, Firebase, MySQL, SQLite, Git, Figma.) Tj ET
-0.17 0.23 0.29 rg BT /F1 9.2 Tf 1 0 0 1 49 550.40 Tm (Development: REST API, GraphQL, web and mobile applications. Architecture: Requirements analysis, TOGAF 10,) Tj ET
-0.17 0.23 0.29 rg BT /F1 9.2 Tf 1 0 0 1 49 538.80 Tm (UML, BPMN.) Tj ET
-0.11 0.27 0.40 rg BT /F2 9.7 Tf 1 0 0 1 49 524.20 Tm (PROFESSIONAL EXPERIENCE) Tj ET
-0.78 0.83 0.87 RG 0.7 w 49 509.20 m 563 509.20 l S
-0.13 0.23 0.32 rg BT /F2 9.6 Tf 1 0 0 1 49 499.20 Tm (Software Developer Intern | Infranexia / PT Telkom Infrastruktur Indonesia | Jun-Aug 2025) Tj ET
-0.17 0.23 0.29 rg BT /F1 9.2 Tf 1 0 0 1 58 486.70 Tm (Collaborated on Laravel/MySQL application features; contributed to Laravel/Livewire Fallout and Pelurusan) Tj ET
-0.17 0.23 0.29 rg BT /F1 9.2 Tf 1 0 0 1 58 475.10 Tm (reporting with role-based access and Telegram Bot API integration. Developed a Node.js Bot KML prototype) Tj ET
-0.17 0.23 0.29 rg BT /F1 9.2 Tf 1 0 0 1 58 463.50 Tm (for asset points, route waypoints, and KML/CSV reporting.) Tj ET
-0.11 0.27 0.40 rg BT /F2 9.7 Tf 1 0 0 1 49 445.90 Tm (SELECTED ACADEMIC & PERSONAL PROJECTS) Tj ET
-0.78 0.83 0.87 RG 0.7 w 49 430.90 m 563 430.90 l S
-0.13 0.23 0.32 rg BT /F2 9.6 Tf 1 0 0 1 49 420.90 Tm (LembaraSmart | JavaScript Web & Flutter | In Progress) Tj ET
-0.17 0.23 0.29 rg BT /F1 9.2 Tf 1 0 0 1 58 408.40 Tm (Developing a library borrowing web application and planning Flutter mobile integration, including) Tj ET
-0.17 0.23 0.29 rg BT /F1 9.2 Tf 1 0 0 1 58 396.80 Tm (catalog, member verification, barcode, borrowing, and return workflows.) Tj ET
-0.13 0.23 0.32 rg BT /F2 9.6 Tf 1 0 0 1 49 382.20 Tm (MoneyFlow | Flutter, Firebase) Tj ET
-0.17 0.23 0.29 rg BT /F1 9.2 Tf 1 0 0 1 58 369.70 Tm (Personal finance application for income/expense tracking, wallets, analytics, and Firebase user data.) Tj ET
-0.13 0.23 0.32 rg BT /F2 9.6 Tf 1 0 0 1 49 355.10 Tm (ListNote | Flutter, Firebase) Tj ET
-0.17 0.23 0.29 rg BT /F1 9.2 Tf 1 0 0 1 58 342.60 Tm (Notes and task management with Firebase Authentication, Cloud Firestore, and Figma-based UI designs.) Tj ET
-0.13 0.23 0.32 rg BT /F2 9.6 Tf 1 0 0 1 49 328.00 Tm (Project IAE / TicketMaster | Python, Flask, REST API, GraphQL, SQLite) Tj ET
-0.17 0.23 0.29 rg BT /F1 9.2 Tf 1 0 0 1 58 315.50 Tm (Academic integration prototype; tested GraphQL queries and mutations against a Flask Route API.) Tj ET
-0.13 0.23 0.32 rg BT /F2 9.6 Tf 1 0 0 1 49 300.90 Tm (DALANG | Laravel, MySQL) Tj ET
-0.17 0.23 0.29 rg BT /F1 9.2 Tf 1 0 0 1 58 288.40 Tm (Collaborated on a team-based academic marketplace for recycled products and customer orders.) Tj ET
-0.13 0.23 0.32 rg BT /F2 9.6 Tf 1 0 0 1 49 273.80 Tm (Village Letter Monitoring Dashboard | Laravel, MySQL | Dec 2025-Jan 2026) Tj ET
-0.17 0.23 0.29 rg BT /F1 9.2 Tf 1 0 0 1 58 261.30 Tm (Capstone project tracking internal and external village correspondence via an administrative dashboard.) Tj ET
-0.11 0.27 0.40 rg BT /F2 9.7 Tf 1 0 0 1 49 243.70 Tm (EDUCATION) Tj ET
-0.78 0.83 0.87 RG 0.7 w 49 228.70 m 563 228.70 l S
-0.13 0.23 0.32 rg BT /F2 9.6 Tf 1 0 0 1 49 218.70 Tm (Telkom University | B.Sc. in Information Systems | Sep 2022-Aug 2026 | GPA 3.61/4.00) Tj ET
-0.17 0.23 0.29 rg BT /F1 9.2 Tf 1 0 0 1 58 206.20 Tm (Thesis: SIAKANG enterprise architecture blueprint for Bojongsoang flood preparedness using TOGAF 10.) Tj ET
-0.17 0.23 0.29 rg BT /F1 9.2 Tf 1 0 0 1 58 194.60 Tm (Research article accepted for publication in JUTIF; publication is pending.) Tj ET
-0.11 0.27 0.40 rg BT /F2 9.7 Tf 1 0 0 1 49 177.00 Tm (CERTIFICATION & ACTIVITIES) Tj ET
-0.78 0.83 0.87 RG 0.7 w 49 162.00 m 563 162.00 l S
-0.17 0.23 0.29 rg BT /F1 9.2 Tf 1 0 0 1 49 152.00 Tm (BNSP Certified Enterprise Architect \(2025\). EPRT 473/677 - Telkom University Language Center \(2025\). BPMSI) Tj ET
-0.17 0.23 0.29 rg BT /F1 9.2 Tf 1 0 0 1 49 140.40 Tm (Aspiration Commission Member \(Mar 2023-Mar 2024\).) Tj ET
-endstream
+<<
+/BaseFont /Times-Roman /Encoding /WinAnsiEncoding /Name /F3 /Subtype /Type1 /Type /Font
+>>
 endobj
 5 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Times-Roman /Encoding /WinAnsiEncoding >>
+<<
+/Contents 9 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 8 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
 endobj
 6 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Times-Bold /Encoding /WinAnsiEncoding >>
+<<
+/PageMode /UseNone /Pages 8 0 R /Type /Catalog
+>>
+endobj
+7 0 obj
+<<
+/Author (Kahfi Fauzan Habibi) /CreationDate (D:20261207055942+00'00') /Creator (anonymous) /Keywords () /ModDate (D:20261207055942+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (unspecified) /Title (Kahfi Fauzan Habibi - Curriculum Vitae) /Trapped /False
+>>
+endobj
+8 0 obj
+<<
+/Count 1 /Kids [ 5 0 R ] /Type /Pages
+>>
+endobj
+9 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 2589
+>>
+stream
+Gau0DgN)&i&UjCToM]Lq:_<$tG@(DKUeQc3)%gmAjd.,EUrEHi>[/O)jc@`U!C4G,.927nEYXQP%AjZI:NrEPMbO&ToP^63>srcu\&bj(g6(J8/k&F%7;qh09t%%Pm;CH."5b/HA6?Ql+N&@L[cLGm="d\Cg!56Pdku_b&l=h?03@-0q1@bfmD$MRH66HE/f&@SqEiT%#F6o6,B+('ZfP;!hh;Le0O]YDf,hPqog`6H_!Gni,.a^GOn5lS0PBWK=j]1^aBeJ[$;QrcJZ&(S$S7%u"YK;&mgE/&RK!Q7To%`B9\.TAL?20(5gdY(I/Yp8I(r/bZ$ak*r/Bik_,NUM`C'cu?pO2thkn2qc90F]cc1u(_:jq"s(;'i]A!WRq!1+R+uNhtSI1oHLs'+(GP,"-IX\-[c*_7nd+0-Y7_;5_XJ[8WkD@:Q.j@2"m(7TsU+J^P#[Y]HYqq4#qW?gc[b32q?AD2-goa]:bs)HqN3Vc\'/ISpR@5`dh7S)EGTK#^an:59UcC+RcgqTrnGBVX2P!o$dhllI[Lp0lYNBB2_0dVg9Tt>l+<]!&!m-Uo<Lc8QnnoJ2A,+WcCRF8I\"Lb6ApkHdU(TQ(':OJ#`M!hhVm)!G7)e2$6nD-4ltDnG1sU>PO\je^@.+)`58bEKmki*f>%`+d)TWMQ-7(hGXZe_.>ENr8LI3P#%30jbi/)qPXpCW>*-Q#MA_*V-mWYXX/4Yr/MJZLq0U6+>2aEL/0*;Pd_fs*0+OTAEEEWSB^1it#e`Ph,qYkdq<V3h*/=2jXZH%/:c!^_J*7oY24h``:YqAm+C:<<eYOmB/YYAAY"6(Cc*I.=kI]Df]>ePU$*ml8aYb\^fB_/^06'7B\?G>AlnRhLf:`s9n>-`a220]ZCr)"/U7.[dg5b?BHZ*JeB?`sJga#bd!l9/2)O6Baoh"ZJrf<VLO"c)a_Xe,07p]5A)1ehPPlr$:+^OnAU.*jQK&\Sj.2A[c[IgGrOmR>K5llC0:81aTN32nri:gTQ,,"59m.+mKR6+sf7V^!\dmkm:*V,V`q&%@%9(X=JB>QNB2DHGJ?Z!L_.R&jUJ0eC@jVVKGqZ(Bc&B%PMbCH:^?KBCAYB9-gucJ$Fq60mops(^J@ci\cpb:[mV6L-m26m(JsdJ(q#*Dsc(H^Qb7AQ@7S<F("()aDjJ=]k-d5]#mG'QF47_X6;WAR6*\>?@c6Q0e)%]Lrd(ZP;K&F?s.&ZnCVVh6GlCM+XmRH6H49VD9>=(<8JXe6[NkU0^;*Z?j%o.Q";>QlVW(,s44"#Bs=J:V0d^ktoGn<i?4U/jl]kGsrT#2]ui+fQ074I-Q9SR]C+EP@M[HbLn_@>nT^*!Dfo%XR7?I:)gG0\99?f\j=\1?AVq6lt-]e[3]iq>*%dNYA)Y!qQr`P"r7*_DbihlGO,f9eS->T<;,+h>'3b@2WRg@9SF2j)Y.\D.iiA\!`j%?m\N;f06k\upp-(Q4]P%[Eegqq,tg6^V7[IF.ZD`l+/F_CX"TXaodqEP:`\2P/r8?2.8T[&@$"^5MY+4"'ufBpX:*P%ZDj]>0WPja;(D=%)bV'T<-e!m^u%IgOQ,CtVN@(>aQiCd"n5H!GAUjFIEI^c>@dLU6b@_0oZsrq?+Pc:lZD*pK)n$</QhOr7*a3V[BA!4lu6W[(do6o.iT5%68>2C+2j*/Z=:G:/k)f<eC>SrD)Ij?*K)+ZrS,LRj5oc7*n4>NWmq?F4<0S6&g\PrQKL@jFjuq<Dg9=05X0L^"#Al_WKgNSFE0cDEd:PRTk*=$4d^t@R(nd-pJNa;rt.:>Y^;1A&4M3JZkGGu65fS8K0;re7#kCV3_0SA]MpV36sJVR@j%"<9U`g-_1B+q>euYTTs^$3C.F5fTG-FlI,Mu%_/oO2iHD^L4((gG^oAk+.ZNb2WTgQ\CYDbj>MoV192Kbuinb&2q>&rpVW%0C0<8kknR67GW1GVBNo+&?ef)k9:pAhgRgR`/;W2hFe<U=;B-a*IcKYZe?ebR0]4_:iHB23rhi:qlj;1LBZj:<+;3:k)WYP/i^<c#?Jl\F,UN@GPIQH)L:(Jq.CZ($"((([r(&_I>l*9c'<`^l0fq+$?'P@m),LTN&c41%nmkS.&fC(C$HpT/&lEoW`[\:PD`)J&A[sgfp;p<?'AWP(W8/S[dB4uk[6jOm7-u)4&!GX-C6/?,XE%QhX@--3F,)`kcHYCgIZ2baQ1/IO]SfPT*`+mV!UM0s]G'Q.Y,7Gp&<I$KKSb[o\40G,Hjk3\]6Z)"EgDjtB-q3f^k[#*qfV%DFB>2cJ+4R5tG;G#8[I5__:.GN;m9slJiK^,`b)IH<LZ9`OrZ[/@(I9q.aYp7]Q;P%(,>b:LJuO8BTNi+X4X4u@$X_6]9?G!8QLQUeI;<<c9([k)>a^4='L6dkK\>L\EdR[O+)[jm]G#:E&).kC@bt8EUmIe(faZ.X)X\c&_eHLQ["oL(=-";d)`5SFLj32%q2669$$t+d>*#Q\oieO:._O)G_7&%n-GiI7SGV@:M#PKQ_:FP;C9sS;4G`1'Y(q7<I%r^ik1qR%B^po38o$p:\RL8%]5uOe\=_Xg"%dG1"+F-s:]~>endstream
 endobj
 xref
-0 7
+0 10
 0000000000 65535 f 
-0000000009 00000 n 
-0000000058 00000 n 
-0000000115 00000 n 
-0000000251 00000 n 
-0000005746 00000 n 
-0000005845 00000 n 
+0000000061 00000 n 
+0000000112 00000 n 
+0000000219 00000 n 
+0000000327 00000 n 
+0000000436 00000 n 
+0000000639 00000 n 
+0000000707 00000 n 
+0000001008 00000 n 
+0000001067 00000 n 
 trailer
-<< /Size 7 /Root 1 0 R >>
+<<
+/ID 
+[<42567865489293554105245ad338213b><42567865489293554105245ad338213b>]
+% ReportLab generated PDF document -- digest (opensource)
+
+/Info 7 0 R
+/Root 6 0 R
+/Size 10
+>>
 startxref
-5943
+3747
 %%EOF

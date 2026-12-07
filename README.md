@@ -10,7 +10,7 @@ Information Systems graduate, Telkom University (2026) · GPA 3.61/4.00.
 
 ## About
 
-A personal portfolio connecting business analysis, enterprise architecture, software development and application integration. The website includes nine curated project case studies (including DALANG), interactive browser previews, certifications, experience, education, and a live public GitHub activity feed.
+A personal portfolio connecting business analysis, enterprise architecture, software development and application integration. The website includes eleven curated project case studies (including Mini ERP, LembaraSmart, and DALANG), interactive browser previews, certifications, experience, education, and a live public GitHub activity feed.
 
 **[Explore the live portfolio →](https://kahfifauzan.github.io/)**
 
@@ -18,11 +18,13 @@ A personal portfolio connecting business analysis, enterprise architecture, soft
 
 | Project | Period of work | Focus | Source |
 | --- | --- | --- | --- |
+| Mini ERP | 2026 (local MVP) | React, TypeScript, Express, PostgreSQL; multi-warehouse ERP | [Portfolio simulation](https://kahfifauzan.github.io/mini-erp-demo.html) |
+| LembaraSmart | 2026 (in development) | React, TypeScript, Cloudflare Workers/D1, library circulation | [Repository](https://github.com/KahfiFauzan/Initial-LembaraSmart-source) |
 | SIAKANG | 2026 (thesis) | Enterprise architecture, TOGAF ADM 10, flood preparedness | [Case study](https://kahfifauzan.github.io/#work) |
 | Fallout & Pelurusan | Started Jun 2025 (internship) | Laravel reporting, Telegram Bot API | [Repository](https://github.com/KahfiFauzan/KP-Telkom2025) |
 | Village Letter Monitoring | 2025–2026 (capstone) | Business processes, administrative dashboard | [Repository](https://github.com/KahfiFauzan/monitoringsurat) |
 | ListNote | 2026 (development) | Flutter, Firebase, notes and task management | [Repository](https://github.com/KahfiFauzan/ListNote) |
-| MoneyFlow | 2026 (development) | Flutter, Firebase, personal finance analytics | [Repository](https://github.com/KahfiFauzan/MoneyFlow) |
+| MoneyFlow | 2026 (APK v0.2.0 and ongoing development) | Flutter, Firebase, personal finance analytics | [Android release](https://github.com/KahfiFauzan/MoneyFlow/releases/tag/v0.2.0) |
 | TicketMaster — Project IAE | 2025 academic project; Route API tested 28 Nov 2026 | Flask, REST API, GraphQL query/mutation, SQLite | [Repository](https://github.com/KahfiFauzan/Project-IAE) |
 | Rexxaz Assistant v13 | 2026 (AI project) | JavaScript, Cloudflare Workers/KV, multi-provider AI and API integration | [Case study](https://kahfifauzan.github.io/#work) |
 | Bot KML | Jul–Aug 2025 (internship prototype) | Node.js Telegram bot, telecom asset locations, cable-distance estimates, KML and CSV RAB | [Source](https://github.com/KahfiFauzan/BotKML) |
@@ -69,3 +71,7 @@ This is a source-grounded **internship prototype**, not production mapping or au
 The developer tested Python on Windows without Docker. REST API and GraphQL `allRoutes` returned four existing routes. GraphQL `createRoute` created Bandung → Surabaya (10 Jam, 700 KM) as ID **5**, and `route(id: "5")` read the matching record back. This verifies the local Route REST API / GraphQL Gateway / SQLite integration, not production deployment or other legacy services. See the [Project IAE README](https://github.com/KahfiFauzan/Project-IAE) for the Windows setup and exact queries.
 
 The portfolio's GraphQL preview uses **synthetic browser-only data** to illustrate the query, mutation and read-back; it does not access the developer's localhost API or write to the real SQLite database.
+
+## December 2026 update
+
+The homepage uses a restrained responsive layout, subtle navigation blur, direct links to bilingual case studies and independent interactive previews. Mini ERP's private source and production data are not published. Its public preview is a separate fictional browser simulation. LembaraSmart's public source and concept demo are linked; production deployment has not been verified. MoneyFlow APK v0.2.0 is an actual release, distinct from work in progress. [Updated CV](assets/media/Kahfi-Fauzan-Habibi-CV.pdf).
