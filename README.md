@@ -75,3 +75,7 @@ The portfolio's GraphQL preview uses **synthetic browser-only data** to illustra
 ## December 2026 update
 
 The homepage uses a restrained responsive layout, subtle navigation blur, direct links to bilingual case studies and independent interactive previews. Mini ERP's private source and production data are not published. Its public preview is a separate fictional browser simulation. LembaraSmart's public source and concept demo are linked; production deployment has not been verified. MoneyFlow APK v0.2.0 is an actual release, distinct from work in progress. [Updated CV](assets/media/Kahfi-Fauzan-Habibi-CV.pdf).
+
+## Design refinement
+
+The static site uses an editorial portfolio layout influenced by Awwwards examples and shadcn/ui semantic theme tokens. Native HTML controls, keyboard focus styling, responsive CSS, and a persisted light/dark theme keep GitHub Pages deployment simple. This is an adaptation of shadcn/ui's design principles, not a React/Tailwind installation. Project and case study URLs are preserved. The CV is formatted as a single-page ATS-oriented resume.
